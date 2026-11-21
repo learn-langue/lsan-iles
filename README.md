@@ -23,6 +23,15 @@ Le dossier `dist/` peut être ouvert avec n'importe quel hébergeur statique (Gi
 Chaque push sur `main` lance `.github/workflows/deploy.yml` : tests, build, puis publication sur GitHub Pages.
 Pour l'activer une fois : **Settings → Pages → Source : GitHub Actions**. L'adresse du site est publique, même si le dépôt est privé.
 
+## Sur iPhone / iPad
+
+Pas d'App Store : l'appli s'installe depuis Safari.
+
+1. Ouvrir https://learn-langue.github.io/lsan-iles/ dans **Safari**.
+2. Bouton **Partager** → **« Sur l'écran d'accueil »** → **Ajouter**.
+
+L'appli s'ouvre alors en plein écran et fonctionne hors ligne. Elle a sa propre mémoire, séparée de Safari : pour reprendre une progression faite dans Safari ou sur un autre appareil, passer par **Réglages → Sauvegarde** (exporter, puis importer).
+
 ## Ce qu'il y a dedans
 
 | Module | Contenu |

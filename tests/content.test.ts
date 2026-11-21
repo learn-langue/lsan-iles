@@ -9,7 +9,7 @@ import { basic } from '../src/domain/grading';
 function walk(dir: string): string[] {
   return readdirSync(dir).flatMap((f) => {
     const p = join(dir, f);
-    return statSync(p).isDirectory() ? walk(p) : /\/n\d+\/.*\.json$/.test(p) ? [p] : [];
+    return statSync(p).isDirectory() ? walk(p) : /[\\/]n\d+[\\/].*\.json$/.test(p) ? [p] : [];
   });
 }
 

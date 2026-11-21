@@ -6,7 +6,7 @@ export function Welcome() {
   const lang = useApp((s) => s.activeLang)!;
   const m = LANG_META[lang];
   return (
-    <div className="mx-auto flex min-h-screen max-w-xl flex-col justify-center px-4 py-10 text-center">
+    <div className="mx-auto flex min-h-app max-w-xl flex-col justify-center px-4 py-10 text-center">
       <div className="text-6xl">{m.flag}</div>
       <h1 className="mt-4 text-3xl font-extrabold">{lang === 'darija' ? 'Marhba bik !' : 'Ansuf !'}</h1>
       <p className="mt-2 text-stone-500">Tu pars de zéro en {m.name.toLowerCase()}, ou tu connais déjà un peu ?</p>

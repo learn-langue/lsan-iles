@@ -56,7 +56,7 @@ export function LessonPlayer() {
 
   if (finished) {
     return (
-      <div className="mx-auto flex min-h-screen max-w-xl flex-col items-center justify-center px-4 py-10 text-center">
+      <div className="mx-auto flex min-h-app max-w-xl flex-col items-center justify-center px-4 py-10 text-center">
         <div className="text-6xl">{'⭐'.repeat(finished.stars)}{'☆'.repeat(3 - finished.stars)}</div>
         <h1 className="mt-4 text-3xl font-extrabold">{lang === 'darija' ? 'Saha !' : 'Ayuz !'}</h1>
         <p className="mt-1 text-stone-500">Leçon « {lesson.title} » terminée</p>
@@ -76,8 +76,8 @@ export function LessonPlayer() {
   }
 
   return (
-    <div className="mx-auto min-h-screen max-w-xl px-4 pb-40">
-      <header className="sticky top-0 z-20 -mx-4 mb-4 flex items-center gap-3 bg-sand-50/95 px-4 py-3 backdrop-blur dark:bg-stone-950/95">
+    <div className="mx-auto min-h-app max-w-xl px-4 pb-40">
+      <header className="sticky top-0 z-20 -mx-4 mb-4 flex items-center gap-3 bg-sand-50/95 px-4 pb-3 backdrop-blur dark:bg-stone-950/95" style={{ paddingTop: 'calc(var(--safe-top) + 0.75rem)' }}>
         <button aria-label="Quitter" className="text-2xl text-stone-400" onClick={() => { if (confirm('Quitter la leçon ? La progression de cette session sera perdue.')) nav(-1); }}>✕</button>
         <ProgressBar value={i / steps.length} />
         <span className="shrink-0 whitespace-nowrap text-sm font-bold text-accent">{score.xp} XP</span>

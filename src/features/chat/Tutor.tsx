@@ -106,7 +106,7 @@ function Conversation({ scenario, onBack }: { scenario: Scenario; onBack: () => 
   const correctionFor = (i: number) => (thread[i + 1]?.data as TutorReply | undefined)?.correction ?? undefined;
 
   return (
-    <div className="-mx-4 -mt-2 flex min-h-[calc(100vh-8rem)] flex-col">
+    <div className="-mx-4 -mt-2 flex min-h-[calc(100dvh-8rem)] flex-col">
       <div className="flex items-center gap-3 border-b border-stone-200 px-4 py-2 dark:border-stone-800">
         <button onClick={onBack} className="text-xl" aria-label="Retour">←</button>
         <span className="text-2xl">{scenario.icon}</span>
@@ -124,7 +124,7 @@ function Conversation({ scenario, onBack }: { scenario: Scenario; onBack: () => 
         )}
         <div ref={endRef} />
       </div>
-      <div className="fixed inset-x-0 bottom-16 z-10 border-t border-stone-200 bg-sand-50/95 backdrop-blur dark:border-stone-800 dark:bg-stone-950/95">
+      <div className="above-nav fixed inset-x-0 z-10 border-t border-stone-200 bg-sand-50/95 backdrop-blur dark:border-stone-800 dark:bg-stone-950/95">
         <div className="mx-auto max-w-xl px-3 py-2">
           {lang === 'kabyle' && (
             <div className="mb-2 flex gap-1 overflow-x-auto">

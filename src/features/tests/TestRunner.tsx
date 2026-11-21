@@ -70,7 +70,7 @@ export function TestRunner({ kind }: { kind: TestKind }) {
   if (summary) {
     const bars: [string, number][] = [['Vocabulaire', summary.vocab], ['Construction', summary.build], ['Mise en situation', summary.context]];
     return (
-      <div className="mx-auto flex min-h-screen max-w-xl flex-col justify-center px-4 py-10">
+      <div className="mx-auto flex min-h-app max-w-xl flex-col justify-center px-4 py-10">
         <p className="text-center text-sm font-bold text-stone-500">{TITLES[kind]}</p>
         <p className="mt-2 text-center text-6xl font-extrabold text-accent">{Math.round(summary.total * 100)} %</p>
         <p className="mt-2 text-center text-lg font-bold">
@@ -94,8 +94,8 @@ export function TestRunner({ kind }: { kind: TestKind }) {
 
   const q = questions[i];
   return (
-    <div className="mx-auto min-h-screen max-w-xl px-4 pb-40">
-      <header className="sticky top-0 z-20 -mx-4 mb-4 flex items-center gap-3 bg-sand-50/95 px-4 py-3 backdrop-blur dark:bg-stone-950/95">
+    <div className="mx-auto min-h-app max-w-xl px-4 pb-40">
+      <header className="sticky top-0 z-20 -mx-4 mb-4 flex items-center gap-3 bg-sand-50/95 px-4 pb-3 backdrop-blur dark:bg-stone-950/95" style={{ paddingTop: 'calc(var(--safe-top) + 0.75rem)' }}>
         <button aria-label="Quitter" className="text-2xl text-stone-400" onClick={() => { if (confirm('Abandonner le test ?')) nav(-1); }}>✕</button>
         <ProgressBar value={i / questions.length} />
         <span className="shrink-0 text-xs font-bold text-stone-500">{TITLES[kind]}{kind === 'placement' ? ` · N${placementLevel}` : ''}</span>

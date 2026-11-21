@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { LANG_META } from '../../content';
 import type { Lang } from '../../domain/types';
 import { DEFAULT_MODELS, exportState, useApp } from '../../store/useApp';
+import { InstallSettings } from '../../components/InstallHint';
 
 export function Settings() {
   const s = useApp((x) => x.settings);
@@ -36,6 +37,8 @@ export function Settings() {
   return (
     <div className="space-y-4">
       <h1 className="text-2xl font-extrabold">Réglages</h1>
+
+      <InstallSettings />
 
       <section className="card space-y-3 p-4">
         <h2 className="font-extrabold">✍️ Écriture de la darija</h2>

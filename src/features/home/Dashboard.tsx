@@ -6,6 +6,7 @@ import { useLangStats } from '../../store/selectors';
 import { ProgressBar, Ring } from '../../components/ui';
 import { useW } from '../../components/text';
 import { ScoreChart } from '../../components/ScoreChart';
+import { InstallHint } from '../../components/InstallHint';
 
 export function Dashboard() {
   const lang = useApp((s) => s.activeLang)!;
@@ -35,6 +36,8 @@ export function Dashboard() {
           ) : <p>Aucune leçon disponible pour ce niveau pour l'instant.</p>}
         </div>
       </section>
+
+      <InstallHint />
 
       <section className="grid grid-cols-3 gap-3">
         <div className="card flex flex-col items-center p-3"><Ring value={st.mastery} /><p className="mt-1 text-xs font-bold text-stone-500">Maîtrise N{lvl.level}</p></div>

@@ -25,13 +25,16 @@ button, a, .chip { -webkit-user-select: none; user-select: none; -webkit-touch-c
 }
 
 @layer components {
-  .card { @apply rounded-2xl bg-white shadow-sm ring-1 ring-stone-200/70 dark:bg-stone-900 dark:ring-stone-800; }
-  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 font-bold transition active:scale-[.98] disabled:opacity-40 disabled:active:scale-100; }
-  .btn-primary { @apply btn bg-accent text-white shadow-[0_4px_0_0_var(--accent-dark)] active:translate-y-[2px] active:shadow-[0_2px_0_0_var(--accent-dark)]; }
-  .btn-ghost { @apply btn bg-stone-100 text-stone-700 hover:bg-stone-200 dark:bg-stone-800 dark:text-stone-200 dark:hover:bg-stone-700; }
-  .chip { @apply rounded-xl border-2 border-stone-200 bg-white px-3 py-2 font-semibold shadow-[0_2px_0_0_theme(colors.stone.200)] transition active:translate-y-[1px] dark:border-stone-700 dark:bg-stone-900 dark:shadow-[0_2px_0_0_theme(colors.stone.700)]; }
-  .chip-on { @apply border-accent bg-accent-soft text-accent-dark dark:text-white; }
+  /* Surfaces : bord très léger + ombre diffuse, plutôt qu'un contour marqué. */
+  .card { @apply rounded-3xl border border-black/[.05] bg-white shadow-soft dark:border-white/[.07] dark:bg-stone-900/80 dark:shadow-none; }
+  .card-hover { @apply transition duration-200 hover:-translate-y-0.5 hover:shadow-lift active:translate-y-0 active:scale-[.99]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3.5 font-bold tracking-[-.01em] transition duration-150 active:scale-[.98] disabled:opacity-40 disabled:active:scale-100; }
+  .btn-primary { @apply btn text-white hover:brightness-110 disabled:hover:brightness-100; background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%); box-shadow: 0 10px 24px -12px var(--accent), inset 0 1px 0 rgb(255 255 255 / .18); }
+  .btn-ghost { @apply btn bg-black/[.04] text-stone-700 hover:bg-black/[.07] dark:bg-white/[.06] dark:text-stone-200 dark:hover:bg-white/10; }
+  .chip { @apply rounded-2xl border border-stone-200/90 bg-white px-3.5 py-2.5 font-semibold text-stone-800 shadow-[0_1px_2px_rgb(0_0_0/.04)] transition duration-150 hover:border-stone-300 active:scale-[.98] dark:border-white/10 dark:bg-white/[.04] dark:text-stone-100 dark:hover:border-white/20; }
+  .chip-on { @apply border-accent bg-accent-soft text-accent-dark dark:text-white; box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 16%, transparent); }
   .badge { @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-bold; }
+  .eyebrow { @apply text-[11px] font-bold uppercase tracking-[.12em]; }
   .bg-accent { background-color: var(--accent); }
   .text-accent { color: var(--accent); }
   .text-accent-dark { color: var(--accent-dark); }
@@ -50,4 +53,4 @@ button, a, .chip { -webkit-user-select: none; user-select: none; -webkit-touch-c
 .pt-safe { padding-top: var(--safe-top); }
 .min-h-app { min-height: 100vh; min-height: 100dvh; }
 /* Élément fixé juste au-dessus de la barre de navigation (tuteur). */
-.above-nav { bottom: calc(var(--nav-h) + var(--safe-bottom)); }
+.above-nav { bottom: calc(var(--nav-h) + max(var(--safe-bottom), .75rem) + .25rem); }

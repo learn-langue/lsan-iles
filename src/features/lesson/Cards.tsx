@@ -6,7 +6,7 @@ export function IntroCard({ vocab, lang, onNext }: { vocab: VocabItem; lang: Lan
   const w = useW();
   return (
     <div className="animate-pop">
-      <p className="mb-3 text-sm font-bold uppercase tracking-wide text-accent">✨ Nouveau mot</p>
+      <p className="eyebrow mb-3 text-accent">✨ Nouveau mot</p>
       <div className="card p-6">
         <div className="flex items-start justify-between gap-3">
           <W w={vocab} lang={lang} className="text-3xl font-extrabold text-accent" arClass="text-2xl mt-1" />
@@ -33,7 +33,7 @@ export function NoteCard({ note, lang, onNext }: { note: GrammarNote; lang: Lang
   const w = useW();
   return (
     <div className="animate-pop">
-      <p className="mb-3 text-sm font-bold uppercase tracking-wide text-accent">🧭 Le truc à savoir</p>
+      <p className="eyebrow mb-3 text-accent">🧭 Le truc à savoir</p>
       <div className="card p-6">
         <h2 className="text-xl font-extrabold">{note.title}</h2>
         <p className="mt-3 leading-relaxed">{note.body}</p>
@@ -53,7 +53,7 @@ export function NoteCard({ note, lang, onNext }: { note: GrammarNote; lang: Lang
 export function ContextCard({ phrase, lang, onNext }: { phrase: ContextPhrase; lang: Lang; onNext: () => void }) {
   return (
     <div className="animate-pop">
-      <p className="mb-3 text-sm font-bold uppercase tracking-wide text-accent">🎬 En situation</p>
+      <p className="eyebrow mb-3 text-accent">🎬 En situation</p>
       <div className="card p-6">
         <W w={phrase} lang={lang} className="text-2xl font-extrabold leading-snug" />
         <p className="mt-2 text-lg text-stone-600 dark:text-stone-300">{phrase.fr}</p>

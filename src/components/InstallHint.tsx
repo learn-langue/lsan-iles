@@ -63,7 +63,7 @@ export function IosSteps() {
       )}
       <li className="flex gap-3"><Step n={1} /><span>Touche le bouton <b>Partager</b> <ShareIcon /> {ipad ? 'en haut à droite' : 'en bas de l’écran'}.</span></li>
       <li className="flex gap-3"><Step n={2} /><span>Fais défiler et choisis <b>« Sur l’écran d’accueil »</b> <span className="rounded border border-stone-300 px-1 text-sm dark:border-stone-600">＋</span>.</span></li>
-      <li className="flex gap-3"><Step n={3} /><span>Touche <b>Ajouter</b>. L’icône Lsan·Iles apparaît : l’appli s’ouvre en plein écran et marche hors ligne.</span></li>
+      <li className="flex gap-3"><Step n={3} /><span>Touche <b>Ajouter</b>. L’icône Lsan apparaît : l’appli s’ouvre en plein écran et marche hors ligne.</span></li>
     </ol>
   );
 }

@@ -43,6 +43,7 @@ L'appli s'ouvre alors en plein écran et fonctionne hors ligne. Elle a sa propre
 | Révision | Flashcards à répétition espacée (À revoir, Moyen, Facile), sprint de 60 s, mots fragiles |
 | Tests | Positionnement adaptatif, examens de palier (80 % pour débloquer), bilan d'évolution rejouable avec historique en courbe |
 | Tuteur IA | 5 scénarios, réplique au niveau de l'apprenant, boutons « Traduire » et « Mot à mot », correction bienveillante |
+| Prière | Horaires du jour calculés sur l'appareil, hors ligne (villes d'Algérie et de France, ou position GPS ; méthodes Algérie 18°/17° ou France 12°), prochaine prière, direction de la qibla avec boussole |
 
 ## Ajouter du contenu
 

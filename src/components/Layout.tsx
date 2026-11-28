@@ -5,7 +5,7 @@ import { visibleStreak } from '../domain/progress';
 import { dayKey } from '../domain/dates';
 import { useApp } from '../store/useApp';
 import { ScriptGuide } from '../features/guide/ScriptGuide';
-import { IconBolt, IconBook, IconCards, IconChat, IconChevronDown, IconFlame, IconHome, IconPath, IconSettings, IconTarget, LangMark } from './icons';
+import { IconBolt, IconBook, IconCards, IconChat, IconChevronDown, IconFlame, IconHome, IconMoon, IconPath, IconSettings, IconTarget, LangMark } from './icons';
 
 const NAV = [
   { to: '/', label: 'Accueil', Icon: IconHome },
@@ -13,6 +13,7 @@ const NAV = [
   { to: '/reviser', label: 'Réviser', Icon: IconCards },
   { to: '/tests', label: 'Tests', Icon: IconTarget },
   { to: '/tuteur', label: 'Tuteur', Icon: IconChat },
+  { to: '/priere', label: 'Prière', Icon: IconMoon },
 ];
 
 const roundBtn = 'flex h-9 w-9 items-center justify-center rounded-full text-stone-500 transition hover:bg-black/5 hover:text-stone-800 dark:text-stone-400 dark:hover:bg-white/10 dark:hover:text-white';
@@ -47,7 +48,7 @@ export function Layout() {
       </header>
       <main className="px-4 pt-1" style={{ paddingBottom: 'calc(var(--nav-h) + var(--safe-bottom) + 2rem)' }}><Outlet /></main>
       <nav aria-label="Navigation principale" className="fixed inset-x-0 bottom-0 z-20 px-3" style={{ paddingBottom: 'max(var(--safe-bottom), .75rem)' }}>
-        <div className="mx-auto grid max-w-md grid-cols-5 rounded-[1.75rem] border border-black/[.06] bg-white/85 p-1.5 shadow-lift backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-stone-900/85" style={{ height: 'var(--nav-h)' }}>
+        <div className="mx-auto grid max-w-md grid-cols-6 rounded-[1.75rem] border border-black/[.06] bg-white/85 p-1.5 shadow-lift backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-stone-900/85" style={{ height: 'var(--nav-h)' }}>
           {NAV.map(({ to, label, Icon }) => (
             <NavLink key={to} to={to} end={to === '/'} className={({ isActive }) => `flex flex-col items-center justify-center gap-0.5 rounded-[1.35rem] text-[10.5px] font-bold transition-colors duration-200 ${isActive ? 'bg-accent-soft text-accent' : 'text-stone-400 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-200'}`}>
               {({ isActive }) => (

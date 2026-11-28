@@ -14,6 +14,7 @@ import { Settings } from './features/settings/Settings';
 import { TestsHome } from './features/tests/TestsHome';
 import { TestRunner } from './features/tests/TestRunner';
 import { Tutor } from './features/chat/Tutor';
+import { Prayer } from './features/prayer/Prayer';
 
 function ReviewRoute() {
   const loc = useLocation();
@@ -47,6 +48,7 @@ function Themed() {
         <Route path="/sprint" element={<Sprint />} />
         <Route path="/tests" element={<TestsHome />} />
         <Route path="/tuteur" element={<Tutor />} />
+        <Route path="/priere" element={<Prayer />} />
         <Route path="/reglages" element={<Settings />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />

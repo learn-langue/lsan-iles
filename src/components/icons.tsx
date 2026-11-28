@@ -29,7 +29,10 @@ export const IconCheck = (p: IconProps) => <Svg {...p}><path d="m5 12.5 4.5 4.5L
 export const IconLock = (p: IconProps) => <Svg {...p}><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5" /><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" /></Svg>;
 export const IconBandage = (p: IconProps) => <Svg {...p}><rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)" /><path d="M10.5 10.5h.01M13.5 13.5h.01M10.5 13.5h.01M13.5 10.5h.01" /></Svg>;
 export const IconChart = (p: IconProps) => <Svg {...p}><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="m7 15 4-4 3 3 6-6" /></Svg>;
-export const IconGrad = (p: IconProps) => <Svg {...p}><path d="M22 9 12 4 2 9l10 5 10-5Z" /><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" /></Svg>;
+export const IconMoon = (p: IconProps) => <Svg {...p}><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" /></Svg>;
+export const IconCompass = (p: IconProps) => <Svg {...p}><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z" /></Svg>;
+export const IconPin = (p: IconProps) => <Svg {...p}><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" /><circle cx="12" cy="9.5" r="2.5" /></Svg>;
+export const IconGrad =(p: IconProps) => <Svg {...p}><path d="M22 9 12 4 2 9l10 5 10-5Z" /><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" /></Svg>;
 
 /** Pastille de langue : une lettre de l'écriture d'origine, à la place d'un drapeau emoji (illisible sur Windows). */
 export function LangMark({ lang, className = 'h-9 w-9 text-lg' }: { lang: Lang; className?: string }) {

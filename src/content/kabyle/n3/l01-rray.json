@@ -1,0 +1,263 @@
+{
+  "id": "kab-n3-l01",
+  "language": "kabyle",
+  "level": 3,
+  "order": 1,
+  "title": "Acu tenniḍ ? Donner son avis",
+  "goal": "Dire ce qu'on pense, demander l'avis de quelqu'un, être d'accord ou non, comparer deux choses et dire si ça plaît, avec tact.",
+  "estimatedMinutes": 14,
+  "regionNote": "Kabyle courant de Grande Kabylie. La « rivalité » amicale entre Grande Kabylie (Tizi Wezzu) et Petite Kabylie (Bgayet) alimente bien des débats… toujours dans la bonne humeur.",
+
+  "grammarNotes": [
+    {
+      "id": "kab11-g-belli",
+      "title": "Belli = que : walaɣ belli…, ẓriɣ belli…",
+      "body": "Pour donner son avis, on relie deux phrases avec belli (que) : walaɣ belli… (je pense que…, mot à mot « je vois que »). Tu connais ur ẓriɣ ara (je ne sais pas) : sans la négation, ẓriɣ belli… veut dire « je sais que… ». Plus court : deg ṛṛay-iw… (à mon avis…).",
+      "examples": [
+        { "text": "Walaɣ belli tesɛiḍ lḥeqq.", "fr": "Je pense que tu as raison." },
+        { "text": "Ẓriɣ belli Bgayet tecbeḥ.", "fr": "Je sais que Béjaïa est belle." },
+        { "text": "Deg ṛṛay-iw, seksu yif.", "fr": "À mon avis, le couscous, c'est mieux." }
+      ]
+    },
+    {
+      "id": "kab11-g-yif",
+      "title": "Comparer : yif, ugar, kifkif",
+      "body": "Yif = il est meilleur que, il dépasse (au féminin : tif). Ugar = plus. Kifkif = pareil, comme en darija. « Seksu yif pizza » : le couscous vaut mieux que la pizza.",
+      "examples": [
+        { "text": "Seksu yif pizza !", "fr": "Le couscous, c'est mieux que la pizza !" },
+        { "text": "Tizi Wezzu d Bgayet, kifkif.", "fr": "Tizi Ouzou et Béjaïa, c'est pareil." }
+      ]
+    },
+    {
+      "id": "kab11-g-macci",
+      "title": "Mačči = ce n'est pas… ; ne pas être d'accord avec tact",
+      "body": "Devant un nom ou un adjectif, « ce n'est pas » se dit mačči : mačči d tidet (ce n'est pas vrai). Pour contredire un aîné, on adoucit : « ahat, maca… » (peut-être, mais…) ou « tesɛiḍ lḥeqq, maca… » (tu as raison, mais…).",
+      "examples": [
+        { "text": "Tesɛiḍ lḥeqq, maca nekk walaɣ belli…", "fr": "Tu as raison, mais moi je pense que…" },
+        { "text": "Ahat… maca mačči d tidet akk.", "fr": "Peut-être… mais ce n'est pas tout à fait vrai." }
+      ]
+    }
+  ],
+
+  "vocabulary": [
+    { "id": "kab11-walag", "text": "walaɣ belli …", "ascii": "walagh belli …", "fr": "Je pense que … (mot à mot « je vois que »)", "pos": "expression", "register": "neutre", "mnemonic": "Wali = voir. « Ad nwali » (on verra), vu au niveau 2.", "variants": ["acu twalaḍ ? (qu'en penses-tu ?)"] },
+    { "id": "kab11-rray", "text": "deg ṛṛay-iw", "ascii": "deg rray-iw", "fr": "À mon avis, selon moi", "pos": "expression", "register": "neutre", "mnemonic": "Ṛṛay = l'avis, l'opinion. -iw = mon." },
+    { "id": "kab11-tennid", "text": "ma d kečč, acu tenniḍ ? / ma d kemm, acu tenniḍ ?", "ascii": "ma d kecc, acu tennid ? / ma d kemm, acu tennid ?", "fr": "Et toi, qu'en dis-tu ? (à un homme / à une femme)", "pos": "expression", "register": "neutre", "answer": { "text": "walaɣ belli …", "fr": "Je pense que …" }, "mnemonic": "Ini = dire. Tenniḍ = tu dis. On reprend « ma d kečč / ma d kemm » du niveau 1." },
+    { "id": "kab11-lheqq", "text": "tesɛiḍ lḥeqq / ur tesɛiḍ ara lḥeqq", "ascii": "tes3id lheqq / ur tes3id ara lheqq", "fr": "Tu as raison / tu as tort", "pos": "expression", "register": "neutre", "mnemonic": "Tesɛiḍ = tu as (niveau 1). Lḥeqq = le vrai, le droit, comme le « l7aq » darija." },
+    { "id": "kab11-yidk", "text": "nekk yid-k / yid-m", "ascii": "nekk yid-k / yid-m", "fr": "Je suis d'accord avec toi (à un homme / à une femme)", "pos": "expression", "register": "neutre", "mnemonic": "Yid-k = avec toi (homme), yid-m = avec toi (femme) : toujours -k / -m.", "variants": ["yid-neɣ (avec nous)", "yid-wen (avec vous)"] },
+    { "id": "kab11-tidet", "text": "d tidet / mačči d tidet", "ascii": "d tidet / macci d tidet", "fr": "C'est vrai / ce n'est pas vrai", "pos": "expression", "register": "neutre", "mnemonic": "Tidet = la vérité, comme dans « s tidet » (vraiment). D = c'est (niveau 1)." },
+    { "id": "kab11-ahat", "text": "ahat", "ascii": "ahat", "fr": "Peut-être", "pos": "mot", "register": "neutre", "mnemonic": "Ahat → « ah, ça… » peut-être bien." },
+    { "id": "kab11-kifkif", "text": "kifkif", "ascii": "kifkif", "fr": "Pareil, c'est la même chose", "pos": "mot", "register": "neutre", "mnemonic": "Le même qu'en darija, et que le « kif-kif » français !" },
+    { "id": "kab11-yif", "text": "yif / ugar", "ascii": "yif / ugar", "fr": "Est meilleur que / plus", "pos": "mot", "register": "neutre", "mnemonic": "Yif → « il file » devant : il dépasse. Ugar → « au gare » de plus.", "variants": ["tif (au féminin)", "ugar n waman (plus d'eau)"] },
+    { "id": "kab11-yeejeb", "text": "yeɛǧeb-iyi / ur iyi-yeɛǧib ara", "ascii": "ye3jeb-iyi / ur iyi-ye3jib ara", "fr": "Ça me plaît / ça ne me plaît pas", "pos": "verbe", "register": "neutre", "mnemonic": "Ɛǧeb = plaire, comme le « y3jebni » darija. Iyi = moi." },
+    { "id": "kab11-yecbeh", "text": "yecbeḥ / tecbeḥ", "ascii": "yecbeh / tecbeh", "fr": "C'est beau (masculin / féminin)", "pos": "verbe", "register": "neutre", "mnemonic": "Cbeḥ = être beau. Avec y- pour il, t- pour elle." },
+    { "id": "kab11-acuger", "text": "acuɣer ? / acku", "ascii": "acugher ? / acku", "fr": "Pourquoi ? / parce que", "pos": "mot", "register": "neutre", "mnemonic": "Acu (quoi) + ɣer (vers) : « vers quoi ? », pourquoi. Acku → « à cause »." },
+    { "id": "kab11-stidet", "text": "s tidet ?", "ascii": "s tidet ?", "fr": "Vraiment ? Sérieux ?", "pos": "expression", "register": "familier", "mnemonic": "S tidet = « en vérité ». En question : sérieux ?" },
+    { "id": "kab11-zrig", "text": "ẓriɣ belli …", "ascii": "zrigh belli …", "fr": "Je sais que …", "pos": "verbe", "register": "neutre", "mnemonic": "Le contraire de « ur ẓriɣ ara » (je ne sais pas) : on retire le sandwich ur … ara !" },
+    { "id": "kab11-akka", "text": "akka-akka", "ascii": "akka-akka", "fr": "Bof, comme ci comme ça", "pos": "expression", "register": "familier", "mnemonic": "Akka = comme ça. Doublé : « comme ci comme ça »." },
+    { "id": "kab11-maca", "text": "maca", "ascii": "maca", "fr": "Mais", "pos": "mot", "register": "neutre", "mnemonic": "Maca → « mais ça… » : mais.", "variants": ["lameɛna (on l'entend aussi)"] }
+  ],
+
+  "contextPhrases": [
+    {
+      "id": "kab11-c1",
+      "text": "Tesɛiḍ lḥeqq, maca nekk walaɣ belli…",
+      "fr": "Tu as raison, mais moi je pense que…",
+      "when": "Tu n'es pas d'accord, mais tu veux rester poli·e.",
+      "with": "Un aîné, un collègue",
+      "register": "poli",
+      "culturalNote": "Contredire franchement un aîné peut paraître irrespectueux : on commence par lui donner raison, puis on nuance."
+    },
+    {
+      "id": "kab11-c2",
+      "text": "S tidet ? Yecbeḥ aṭas !",
+      "fr": "Sérieux ? C'est trop beau !",
+      "when": "Tu découvres quelque chose de super.",
+      "with": "Amis",
+      "register": "familier",
+      "culturalNote": "Entre jeunes, le kabyle se mélange volontiers au français et à la darija : « s tidet, c'est trop bien ! »."
+    },
+    {
+      "id": "kab11-c3",
+      "text": "Ma d kemm, acu tenniḍ ?",
+      "fr": "Et toi, qu'en dis-tu ?",
+      "when": "Tu demandes l'avis d'une amie dans une discussion.",
+      "with": "Une amie (à un ami : ma d kečč, acu tenniḍ ?)",
+      "register": "neutre",
+      "culturalNote": "Autrefois, les décisions du village se prenaient en assemblée (tajmaɛt) où chacun donnait son avis : l'art de la discussion est ancien !"
+    },
+    {
+      "id": "kab11-c4",
+      "text": "Tecbeḥ aṭas, a jida ! Ṛebbi ad am-yerr lxir.",
+      "fr": "Elle est très belle, grand-mère ! Que Dieu te le rende en bien.",
+      "when": "Ta grand-mère te montre sa nouvelle robe.",
+      "with": "Une proche",
+      "register": "affectueux",
+      "culturalNote": "Un compliment s'accompagne souvent d'une bénédiction : c'est une façon d'éloigner le mauvais œil."
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "kab11-d1",
+      "type": "chatSim",
+      "title": "Tizi ou Bgayet ? Le grand débat",
+      "contact": { "name": "Massi", "avatar": "🧑🏻", "relation": "cousin", "register": "familier" },
+      "turns": [
+        { "from": "them", "text": "Tizi Wezzu tif Bgayet ! Ma d kemm, acu tenniḍ ? 😏", "fr": "Tizi Ouzou, c'est mieux que Béjaïa ! Et toi, qu'en dis-tu ? 😏" },
+        {
+          "from": "me",
+          "prompt": "Dis-lui qu'il a tort (ta mère est de Béjaïa !)",
+          "options": [
+            { "text": "Ur tesɛiḍ ara lḥeqq ! Bgayet tecbeḥ ugar 😄", "fr": "Tu as tort ! Béjaïa est plus belle 😄", "score": "natural", "feedback": "Parfait : ur tesɛiḍ ara lḥeqq + ugar. Entre cousins, on peut être direct." },
+            { "text": "Nekk yid-k.", "fr": "Je suis d'accord avec toi.", "score": "wrong", "feedback": "Ta mère est de Béjaïa… elle ne te le pardonnera pas 😄", "reaction": { "text": "Hhh ! Ma d yemma-m ?! 😂", "fr": "Haha ! Et ta mère alors ?! 😂" } },
+            { "text": "Ur ẓriɣ ara.", "fr": "Je ne sais pas.", "score": "ok", "feedback": "Prudent… mais il attend un vrai avis !" }
+          ]
+        },
+        { "from": "them", "text": "Acuɣer ? 🤨", "fr": "Pourquoi ? 🤨" },
+        {
+          "from": "me",
+          "prompt": "Réponds : « Parce que la mer est à Béjaïa »",
+          "build": {
+            "answer": ["acku", "lebḥer", "di", "Bgayet"],
+            "distractors": ["acuɣer", "kifkif"],
+            "text": "Acku lebḥer di Bgayet.",
+            "fr": "Parce que la mer est à Béjaïa."
+          }
+        },
+        { "from": "them", "text": "Hhh ahat… maca idurar n Jerjer yifen akk !", "fr": "Haha peut-être… mais les montagnes du Djurdjura sont les plus belles !" },
+        {
+          "from": "me",
+          "prompt": "Termine en disant que c'est pareil",
+          "options": [
+            { "text": "Hhh, kifkif ! Tamurt meṛṛa tecbeḥ ❤️", "fr": "Haha, c'est pareil ! Tout le pays est beau ❤️", "score": "natural", "feedback": "Bien joué : kifkif, et tout le monde est content." },
+            { "text": "Seksu ur iyi-yeɛǧib ara.", "fr": "Le couscous ne me plaît pas.", "score": "wrong", "feedback": "Hors sujet… et ne pas aimer le couscous, là tu perds le débat 😄" },
+            { "text": "D tidet.", "fr": "C'est vrai.", "score": "ok", "feedback": "Tu lui donnes raison… Béjaïa va pleurer 😄" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kab11-d2",
+      "type": "chatSim",
+      "title": "La nouvelle robe de Jida",
+      "contact": { "name": "Jida", "avatar": "👵🏼", "relation": "grand-mère", "register": "affectueux" },
+      "turns": [
+        { "from": "them", "text": "Uɣeɣ-d taqendurt tamaynut i tmeɣra 👗 Acu twalaḍ, a yelli ?", "fr": "J'ai acheté une nouvelle robe pour la fête 👗 Qu'en penses-tu, ma fille ?" },
+        {
+          "from": "me",
+          "prompt": "Fais-lui un compliment",
+          "options": [
+            { "text": "Tecbeḥ aṭas, a jida ! Ṛebbi ad am-yerr lxir.", "fr": "Elle est très belle, grand-mère ! Que Dieu te le rende en bien.", "score": "natural", "feedback": "Parfait : compliment + bénédiction." },
+            { "text": "Ur iyi-teɛǧib ara.", "fr": "Elle ne me plaît pas.", "score": "wrong", "feedback": "Aïe… à ta grand-mère, pour sa robe de fête ? 😬", "reaction": { "text": "Acu ?! 😢", "fr": "Quoi ?! 😢" } },
+            { "text": "Akka-akka.", "fr": "Bof.", "score": "ok", "feedback": "Bof ? 😄 Un vrai compliment ferait plaisir." }
+          ]
+        },
+        { "from": "them", "text": "Tanemmirt ! Maca tazegzawt neɣ tawreɣt, anta i kem-yeɛǧben ugar ?", "fr": "Merci ! Mais la verte ou la jaune, laquelle te plaît le plus ?" },
+        {
+          "from": "me",
+          "prompt": "Réponds : « À mon avis, la verte est plus belle »",
+          "build": {
+            "answer": ["deg", "ṛṛay-iw", ",", "tazegzawt", "tecbeḥ", "ugar"],
+            "distractors": ["tawreɣt", "kifkif"],
+            "text": "Deg ṛṛay-iw, tazegzawt tecbeḥ ugar.",
+            "fr": "À mon avis, la verte est plus belle."
+          }
+        },
+        { "from": "them", "text": "Ula d nekk ! Nekk yid-m, a yelli 😊", "fr": "Moi aussi ! Je suis d'accord avec toi, ma fille 😊" }
+      ]
+    }
+  ],
+
+  "exercises": [
+    { "id": "kab11-e1", "type": "matchPairs", "instruction": "Relie chaque mot à sa traduction", "pairs": ["kab11-ahat", "kab11-kifkif", "kab11-tidet", "kab11-yecbeh", "kab11-acuger", "kab11-maca"] },
+    {
+      "id": "kab11-e2", "type": "mcq",
+      "instruction": "« Tesɛiḍ lḥeqq » veut dire…",
+      "options": ["Tu as raison", "Tu as tort", "Tu as le temps"], "answer": "Tu as raison",
+      "explanation": "Mot à mot « tu as le vrai ». Tu as tort : ur tesɛiḍ ara lḥeqq."
+    },
+    {
+      "id": "kab11-e3", "type": "letterHunt",
+      "instruction": "Quelle lettre kabyle manque ?",
+      "items": [
+        { "masked": "ye_ǧeb-iyi", "answer": "ɛ", "full": "yeɛǧeb-iyi" },
+        { "masked": "yecbe_", "answer": "ḥ", "full": "yecbeḥ" },
+        { "masked": "acu_er ?", "answer": "ɣ", "full": "acuɣer ?" },
+        { "masked": "ma_či d tidet", "answer": "č", "full": "mačči d tidet" }
+      ],
+      "options": ["ɛ", "ḥ", "ɣ", "č", "c"]
+    },
+    {
+      "id": "kab11-e4", "type": "mcq",
+      "instruction": "Ta grand-mère te montre sa nouvelle robe et te demande ton avis. Que dis-tu ?",
+      "options": ["Tecbeḥ aṭas, a jida !", "Ur iyi-teɛǧib ara.", "Akka-akka."], "answer": "Tecbeḥ aṭas, a jida !",
+      "explanation": "Un compliment sincère, de préférence avec une bénédiction."
+    },
+    {
+      "id": "kab11-e5", "type": "cloze",
+      "instruction": "Le débat continue. Complète.",
+      "lines": [
+        { "who": "Massi", "text": "Seksu {{1}} pizza !" },
+        { "who": "Lina", "text": "{{2}} tesɛiḍ ara lḥeqq !" }
+      ],
+      "blanks": {
+        "1": { "options": ["yif", "tif", "ugar"], "answer": "yif", "hint": "Seksu est masculin : yif (il vaut mieux que)." },
+        "2": { "options": ["Ur", "Ad", "Mačči"], "answer": "Ur", "hint": "Tu as tort : le sandwich ur … ara autour de tesɛiḍ." }
+      },
+      "explanation": "Yif = est meilleur que (tif au féminin). Ur tesɛiḍ ara lḥeqq = tu as tort."
+    },
+    {
+      "id": "kab11-e6", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Tu demandes son avis à ton amie Tanina.",
+      "tokens": ["Ma", "d", "kečč", ",", "acu", "tenniḍ", "?"],
+      "intruderIndex": 2, "fix": "kemm",
+      "explanation": "Tanina est une femme : « ma d kemm, acu tenniḍ ? »."
+    },
+    {
+      "id": "kab11-e7", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Tu dis à Massi que tu es d'accord avec lui.",
+      "tokens": ["Nekk", "yid-m", "!"],
+      "intruderIndex": 1, "fix": "yid-k",
+      "explanation": "Massi est un homme : « nekk yid-k » (yid-m, c'est pour une femme)."
+    },
+    {
+      "id": "kab11-e8", "type": "registerSort",
+      "instruction": "D'accord ou pas d'accord ?",
+      "bins": [
+        { "id": "oui", "label": "D'accord", "avatar": "👍" },
+        { "id": "non", "label": "Pas d'accord", "avatar": "👎" }
+      ],
+      "items": [
+        { "text": "Tesɛiḍ lḥeqq !", "bin": "oui" },
+        { "text": "Mačči d tidet !", "bin": "non" },
+        { "text": "Nekk yid-k.", "bin": "oui" },
+        { "text": "Ur tesɛiḍ ara lḥeqq.", "bin": "non" }
+      ],
+      "explanation": "D'accord : tesɛiḍ lḥeqq, nekk yid-k. Pas d'accord : mačči d tidet, ur tesɛiḍ ara lḥeqq."
+    },
+    {
+      "id": "kab11-e9", "type": "sentenceBuilder",
+      "instruction": "Traduis : « Je pense que le couscous est meilleur que la pizza »",
+      "fr": "Je pense que le couscous est meilleur que la pizza",
+      "answer": ["walaɣ", "belli", "seksu", "yif", "pizza"],
+      "distractors": ["tif", "kifkif"],
+      "explanation": "Walaɣ belli = je pense que. Seksu est masculin : yif (tif au féminin)."
+    },
+    {
+      "id": "kab11-e10", "type": "typeAnswer",
+      "instruction": "Écris en kabyle : « Peut-être »",
+      "fr": "Peut-être",
+      "accept": ["ahat"],
+      "asciiTolerance": true,
+      "explanation": "Ahat = peut-être."
+    }
+  ],
+
+  "srs": {
+    "introduce": ["kab11-walag", "kab11-rray", "kab11-tennid", "kab11-lheqq", "kab11-yidk", "kab11-tidet", "kab11-ahat", "kab11-kifkif", "kab11-yif", "kab11-yeejeb"],
+    "bonus": ["kab11-yecbeh", "kab11-acuger", "kab11-stidet", "kab11-zrig", "kab11-akka", "kab11-maca"]
+  }
+}

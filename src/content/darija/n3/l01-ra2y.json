@@ -1,0 +1,260 @@
+{
+  "id": "dz-n3-l01",
+  "language": "darija",
+  "level": 3,
+  "order": 1,
+  "title": "Wach t9oul ? Donner son avis",
+  "goal": "Dire ce qu'on pense, demander l'avis de quelqu'un, être d'accord ou non, comparer deux choses et dire si ça plaît, avec tact.",
+  "estimatedMinutes": 14,
+  "regionNote": "Darija du centre. « Hayel » (génial) et « machi normal » (dingue) sont très employés par les jeunes. À l'ouest, on entend « zwin » partout pour dire « beau, bien ».",
+
+  "grammarNotes": [
+    {
+      "id": "dz11-g-belli",
+      "title": "Belli = que : nkhemmem belli…, 3labali belli…",
+      "body": "Pour introduire une opinion, on relie deux phrases avec belli (que) : nkhemmem belli… (je pense que…). Tu connais ma3labalich (je ne sais pas) : sans la négation, 3labali belli… veut dire « je sais que… ». Plus court : 3la hsabi… (selon moi…).",
+      "examples": [
+        { "chat": "Nkhemmem belli 3andek l7aq.", "fr": "Je pense que tu as raison." },
+        { "chat": "3labali belli Wahran zwina.", "fr": "Je sais qu'Oran est belle." },
+        { "chat": "3la hsabi, ta3am khir.", "fr": "Selon moi, le couscous, c'est mieux." }
+      ]
+    },
+    {
+      "id": "dz11-g-compare",
+      "title": "Comparer : khir men, ktar men, kifkif",
+      "body": "Khir men = mieux que, ktar men = plus que, et kifkif = pareil. Pas besoin d'accorder : « Dzayer khir men Wahran ? » (Alger est mieux qu'Oran ?), « nhebb lbhar ktar men ljbel » (j'aime la mer plus que la montagne).",
+      "examples": [
+        { "chat": "Ta3am khir men pizza !", "fr": "Le couscous, c'est mieux que la pizza !" },
+        { "chat": "Dzayer w Wahran, kifkif.", "fr": "Alger et Oran, c'est pareil." }
+      ]
+    },
+    {
+      "id": "dz11-g-tact",
+      "title": "Ne pas être d'accord… avec tact",
+      "body": "Ma 3andekch l7aq (tu as tort) est direct : entre amis ça passe, mais avec un aîné on adoucit : « yemken, bessah… » (peut-être, mais…) ou « 3andek l7aq, bessah… » (tu as raison, mais…). La négation reprend le sandwich ma … ch autour de 3andek.",
+      "examples": [
+        { "chat": "3andek l7aq, bessah ana nkhemmem belli…", "fr": "Tu as raison, mais moi je pense que…" },
+        { "chat": "Yemken… bessah machi sah ga3.", "fr": "Peut-être… mais ce n'est pas tout à fait vrai." }
+      ]
+    }
+  ],
+
+  "vocabulary": [
+    { "id": "dz11-nkhemmem", "chat": "nkhemmem belli …", "latin": "nkhemmem belli …", "ar": "نخمّم بلي…", "fr": "Je pense que …", "pos": "expression", "register": "neutre", "mnemonic": "Khemmem = réfléchir. « Khemmem mlih ! » = réfléchis bien !", "variants": ["wach tkhemmem ? (qu'est-ce que tu penses ?)"] },
+    { "id": "dz11-hsabi", "chat": "3la hsabi", "latin": "ʿla ḥsabi", "ar": "على حسابي", "fr": "Selon moi, à mon avis", "pos": "expression", "register": "neutre", "mnemonic": "Hsab = le compte, le calcul : « selon mes calculs »." },
+    { "id": "dz11-t9oul", "chat": "nta wach t9oul ? / nti wach t9ouli ?", "latin": "nta wach tqoul ? / nti wach tqouli ?", "ar": "نتا واش تقول؟ / نتي واش تقولي؟", "fr": "Et toi, qu'en dis-tu ? (à un homme / à une femme)", "pos": "expression", "register": "neutre", "answer": { "chat": "nkhemmem belli …", "fr": "Je pense que …" }, "mnemonic": "Qal = dire. T9oul = tu dis, t9ouli à une femme." },
+    { "id": "dz11-l7aq", "chat": "3andek l7aq / ma 3andekch l7aq", "latin": "ʿandek lḥaq / ma ʿandekch lḥaq", "ar": "عندك الحق / ما عندكش الحق", "fr": "Tu as raison / tu as tort", "pos": "expression", "register": "neutre", "mnemonic": "Mot à mot « tu as le droit (le vrai) ». L7aq = la vérité, le droit.", "variants": ["3andha l7aq (elle a raison)"] },
+    { "id": "dz11-m3ak", "chat": "ana m3ak", "latin": "ana mʿak", "ar": "أنا معاك", "fr": "Je suis d'accord avec toi (mot à mot « je suis avec toi »)", "pos": "expression", "register": "neutre", "mnemonic": "M3a = avec (vu au niveau 1). M3ak = avec toi.", "variants": ["ana m3aki (à une femme)", "ana m3akoum (avec vous)"] },
+    { "id": "dz11-sah", "chat": "sah / machi sah", "latin": "ṣaḥ / machi ṣaḥ", "ar": "صح / ماشي صح", "fr": "C'est vrai / ce n'est pas vrai", "pos": "expression", "register": "neutre", "mnemonic": "Sah → « ça ! » : c'est ça ! Avec machi (pas, vu au marché).", "variants": ["sah ? (vraiment ?)"] },
+    { "id": "dz11-yemken", "chat": "yemken", "latin": "yemken", "ar": "يمكن", "fr": "Peut-être", "pos": "mot", "register": "neutre", "mnemonic": "Yemken → « y'a moyen » : c'est possible." },
+    { "id": "dz11-kifkif", "chat": "kifkif", "latin": "kifkif", "ar": "كيف كيف", "fr": "Pareil, c'est la même chose", "pos": "mot", "register": "neutre", "mnemonic": "Kif = comme. Kif-kif = comme-comme : pareil. Le français « kif-kif » vient de là !" },
+    { "id": "dz11-khir", "chat": "khir men / ktar men", "latin": "khir men / ktar men", "ar": "خير من / كثر من", "fr": "Mieux que / plus que", "pos": "expression", "register": "neutre", "mnemonic": "Khir = le bien (sbah lkhir). Ktar → « quatre » fois plus !" },
+    { "id": "dz11-y3jebni", "chat": "y3jebni / ma y3jebnich", "latin": "yʿjebni / ma yʿjebnich", "ar": "يعجبني / ما يعجبنيش", "fr": "Ça me plaît / ça ne me plaît pas", "pos": "verbe", "register": "neutre", "mnemonic": "3jeb = plaire, étonner. « 3ajib ! » = c'est étonnant !", "variants": ["t3jebni (elle me plaît)"] },
+    { "id": "dz11-zwin", "chat": "zwin / zwina", "latin": "zwin / zwina", "ar": "زوين / زوينة", "fr": "Beau, joli / belle, jolie", "pos": "adjectif", "register": "neutre", "mnemonic": "Zwin → « zen » : c'est beau et apaisant." },
+    { "id": "dz11-hayel", "chat": "hayel", "latin": "hayel", "ar": "هايل", "fr": "Génial, super", "pos": "adjectif", "register": "familier", "mnemonic": "Hayel → « hyper elle » : c'est hyper bien !", "variants": ["hayla (au féminin)"] },
+    { "id": "dz11-machinormal", "chat": "machi normal", "latin": "machi normal", "ar": "ماشي نورمال", "fr": "Dingue, incroyable (mot à mot « pas normal »)", "pos": "expression", "register": "familier", "mnemonic": "Machi (pas) + normal : ce n'est pas normal tellement c'est fort !", "note": "Selon le ton, ça peut être un compliment (c'est génial !) ou un reproche (c'est inadmissible !)." },
+    { "id": "dz11-wallah", "chat": "wallah", "latin": "wallah", "ar": "والله", "fr": "Je te jure, sérieusement (mot à mot « par Dieu »)", "pos": "mot", "register": "familier", "mnemonic": "On le glisse partout pour insister. « Wallah ? » avec une question = « sérieux ? ».", "note": "Très courant, même pour de petites choses : c'est plus une insistance qu'un vrai serment." },
+    { "id": "dz11-3lach", "chat": "3lach ? / 3lakhater", "latin": "ʿlach ? / ʿlakhaṭer", "ar": "علاش؟ / علاخاطر", "fr": "Pourquoi ? / parce que", "pos": "mot", "register": "neutre", "mnemonic": "3lach → « à la chasse » aux raisons. 3lakhater → « à la cathédrale »… parce que !", "variants": ["khater (parce que, plus court)"] },
+    { "id": "dz11-3labali", "chat": "3labali", "latin": "ʿlabali", "ar": "علابالي", "fr": "Je sais", "pos": "verbe", "register": "neutre", "mnemonic": "Le contraire de ma3labalich (je ne sais pas) : on retire le sandwich ma … ch !", "variants": ["3labali belli … (je sais que …)"] },
+    { "id": "dz11-ga3", "chat": "machi ga3", "latin": "machi gaʿ", "ar": "ماشي ڨاع", "fr": "Pas du tout, pas complètement", "pos": "expression", "register": "familier", "mnemonic": "Ga3 = tout (vu au niveau 2). Machi ga3 = pas tout." }
+  ],
+
+  "contextPhrases": [
+    {
+      "id": "dz11-c1",
+      "chat": "3andek l7aq, bessah ana nkhemmem belli…",
+      "fr": "Tu as raison, mais moi je pense que…",
+      "when": "Tu n'es pas d'accord, mais tu veux rester poli·e.",
+      "with": "Un aîné, un collègue",
+      "register": "poli",
+      "culturalNote": "Contredire franchement un aîné peut paraître irrespectueux : on commence par lui donner raison, puis on nuance."
+    },
+    {
+      "id": "dz11-c2",
+      "chat": "Wallah hayel ! Machi normal !",
+      "fr": "Sérieux, c'est génial ! C'est dingue !",
+      "when": "Tu découvres quelque chose de super (un film, un plat, une vidéo).",
+      "with": "Amis",
+      "register": "familier",
+      "culturalNote": "Les jeunes Algériens adorent ces expressions, et le mélange avec le français : « c'est hayel », « trop normal »…"
+    },
+    {
+      "id": "dz11-c3",
+      "chat": "W nti, wach t9ouli ?",
+      "fr": "Et toi, qu'en dis-tu ?",
+      "when": "Tu demandes l'avis d'une amie dans une discussion.",
+      "with": "Une amie (à un ami : w nta, wach t9oul ?)",
+      "register": "neutre",
+      "culturalNote": "Les discussions animées (football, politique, cuisine) sont un sport national : tout le monde a un avis… et le donne !"
+    },
+    {
+      "id": "dz11-c4",
+      "chat": "Zwina bezzaf, khalti ! Llah ybarek.",
+      "fr": "Elle est très belle, ma tante ! Que Dieu bénisse.",
+      "when": "Ta tante te montre sa nouvelle robe.",
+      "with": "Une proche",
+      "register": "affectueux",
+      "culturalNote": "Un compliment s'accompagne souvent de « llah ybarek » (vu au niveau 1), pour éloigner le mauvais œil."
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "dz11-d1",
+      "type": "chatSim",
+      "title": "Alger ou Oran ? Le grand débat",
+      "contact": { "name": "Amine", "avatar": "🧑🏻", "relation": "cousin", "register": "familier" },
+      "turns": [
+        { "from": "them", "chat": "Wallah Dzayer khir men Wahran ! W nti, wach t9ouli ? 😏", "fr": "Je te jure, Alger c'est mieux qu'Oran ! Et toi, qu'en dis-tu ? 😏" },
+        {
+          "from": "me",
+          "prompt": "Dis-lui qu'il a tort (ton père est d'Oran !)",
+          "options": [
+            { "chat": "Ma 3andekch l7aq ! Wahran zwina ktar 😄", "fr": "Tu as tort ! Oran est plus belle 😄", "score": "natural", "feedback": "Parfait : ma 3andekch l7aq + ktar. Entre cousins, on peut être direct." },
+            { "chat": "Ana m3ak.", "fr": "Je suis d'accord avec toi.", "score": "wrong", "feedback": "Ton père est d'Oran… il ne te le pardonnera pas 😄", "reaction": { "chat": "Hhh ! Babak ysem3ek ?! 😂", "fr": "Haha ! Et si ton père t'entend ?! 😂" } },
+            { "chat": "Ma3labalich.", "fr": "Je ne sais pas.", "score": "ok", "feedback": "Prudent… mais il attend un vrai avis !" }
+          ]
+        },
+        { "from": "them", "chat": "3lach ? 🤨", "fr": "Pourquoi ? 🤨" },
+        {
+          "from": "me",
+          "prompt": "Réponds : « Parce que la mer est plus belle à Oran »",
+          "build": {
+            "answer": ["3lakhater", "lbhar", "zwin", "ktar", "f", "Wahran"],
+            "distractors": ["3lach", "kifkif"],
+            "fr": "Parce que la mer est plus belle à Oran"
+          }
+        },
+        { "from": "them", "chat": "Hhh yemken… bessah ta3am ta3 Dzayer khir !", "fr": "Haha peut-être… mais le couscous d'Alger est meilleur !" },
+        {
+          "from": "me",
+          "prompt": "Termine en disant que c'est pareil",
+          "options": [
+            { "chat": "Hhh, kifkif ! Ga3 lbled zwina ❤️", "fr": "Haha, c'est pareil ! Tout le pays est beau ❤️", "score": "natural", "feedback": "Bien joué : kifkif, et tout le monde est content." },
+            { "chat": "Ta3am ma y3jebnich.", "fr": "Je n'aime pas le couscous.", "score": "wrong", "feedback": "Ne pas aimer le couscous ? Là tu perds le débat 😄" },
+            { "chat": "Sah.", "fr": "C'est vrai.", "score": "ok", "feedback": "Tu lui donnes raison… Oran va pleurer 😄" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dz11-d2",
+      "type": "chatSim",
+      "title": "La nouvelle robe de Khalti Fatiha",
+      "contact": { "name": "Khalti Fatiha", "avatar": "👵🏽", "relation": "tante", "register": "affectueux" },
+      "turns": [
+        { "from": "them", "chat": "Chrit keswa jdida l l3ers 👗 Wach t9ouli, benti ?", "fr": "J'ai acheté une nouvelle robe pour le mariage 👗 Qu'en dis-tu, ma fille ?" },
+        {
+          "from": "me",
+          "prompt": "Fais-lui un compliment",
+          "options": [
+            { "chat": "Zwina bezzaf, khalti ! Llah ybarek.", "fr": "Elle est très belle, ma tante ! Que Dieu bénisse.", "score": "natural", "feedback": "Parfait : compliment + llah ybarek." },
+            { "chat": "Ma t3jebnich.", "fr": "Elle ne me plaît pas.", "score": "wrong", "feedback": "Aïe… à une tante, pour sa robe de mariage ? 😬", "reaction": { "chat": "Kifach ?! 😢", "fr": "Comment ?! 😢" } },
+            { "chat": "Kifkif.", "fr": "C'est pareil.", "score": "ok", "feedback": "Pareil que quoi ? 😄 Un vrai compliment ferait plaisir." }
+          ]
+        },
+        { "from": "them", "chat": "Ya3tik saha ! Bessah lkhadra wella zarqa, wach t3jebek ktar ?", "fr": "Merci ! Mais la verte ou la bleue, laquelle te plaît le plus ?" },
+        {
+          "from": "me",
+          "prompt": "Réponds : « Selon moi, la verte est plus belle »",
+          "build": {
+            "answer": ["3la", "hsabi", ",", "lkhadra", "zwina", "ktar"],
+            "distractors": ["zarqa", "kifkif"],
+            "fr": "Selon moi, la verte est plus belle"
+          }
+        },
+        { "from": "them", "chat": "Ana tani ! Ana m3aki benti 😊", "fr": "Moi aussi ! Je suis d'accord avec toi, ma fille 😊" }
+      ]
+    }
+  ],
+
+  "exercises": [
+    { "id": "dz11-e1", "type": "matchPairs", "instruction": "Relie chaque mot à sa traduction", "pairs": ["dz11-yemken", "dz11-kifkif", "dz11-hayel", "dz11-zwin", "dz11-sah", "dz11-wallah"] },
+    {
+      "id": "dz11-e2", "type": "mcq",
+      "instruction": "« 3andek l7aq » veut dire…",
+      "options": ["Tu as raison", "Tu as tort", "Tu as le temps"], "answer": "Tu as raison",
+      "explanation": "Mot à mot « tu as le vrai ». Tu as tort : ma 3andekch l7aq."
+    },
+    {
+      "id": "dz11-e3", "type": "hiddenDigit",
+      "instruction": "Quel chiffre manque ? (3 = ع, 7 = ح, 9 = ق)",
+      "items": [
+        { "masked": "_andek l7aq", "answer": "3", "full": "3andek l7aq" },
+        { "masked": "3andek l_aq", "answer": "7", "full": "3andek l7aq" },
+        { "masked": "y_jebni", "answer": "3", "full": "y3jebni" },
+        { "masked": "wach t_oul ?", "answer": "9", "full": "wach t9oul ?" }
+      ],
+      "options": ["3", "7", "9"]
+    },
+    {
+      "id": "dz11-e4", "type": "mcq",
+      "instruction": "Ta tante te montre sa nouvelle robe et te demande ton avis. Que dis-tu ?",
+      "options": ["Zwina bezzaf, khalti ! Llah ybarek.", "Ma t3jebnich.", "Kifkif."], "answer": "Zwina bezzaf, khalti ! Llah ybarek.",
+      "explanation": "Un compliment sincère, avec « llah ybarek » pour éloigner le mauvais œil."
+    },
+    {
+      "id": "dz11-e5", "type": "cloze",
+      "instruction": "Le débat continue. Complète.",
+      "lines": [
+        { "who": "Amine", "chat": "Dzayer khir {{1}} Wahran !" },
+        { "who": "Lina", "chat": "Ma {{2}} l7aq !" }
+      ],
+      "blanks": {
+        "1": { "options": ["men", "m3a", "f"], "answer": "men", "hint": "« Mieux que » : khir men." },
+        "2": { "options": ["3andekch", "3andek", "3andich"], "answer": "3andekch", "hint": "Tu as tort : le sandwich ma … ch autour de 3andek." }
+      },
+      "explanation": "Khir men = mieux que. Ma 3andekch l7aq = tu as tort."
+    },
+    {
+      "id": "dz11-e6", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Tu demandes son avis à ta sœur Sara.",
+      "tokens": ["W", "nti", ",", "wach", "t9oul", "?"],
+      "intruderIndex": 4, "fix": "t9ouli",
+      "explanation": "Sara est une femme : « w nti, wach t9ouli ? » (comme nti)."
+    },
+    {
+      "id": "dz11-e7", "type": "registerHunt",
+      "instruction": "Un mot d'arabe littéraire s'est glissé. Touche-le.",
+      "tokens": ["Ra2yi", "belli", "Wahran", "zwina", "bezzaf", "."],
+      "intruderIndex": 0, "fix": "Nkhemmem",
+      "explanation": "« Ra2yi » (mon opinion) est de l'arabe littéraire. En darija : « nkhemmem belli… » ou « 3la hsabi… »."
+    },
+    {
+      "id": "dz11-e8", "type": "registerSort",
+      "instruction": "D'accord ou pas d'accord ?",
+      "bins": [
+        { "id": "oui", "label": "D'accord", "avatar": "👍" },
+        { "id": "non", "label": "Pas d'accord", "avatar": "👎" }
+      ],
+      "items": [
+        { "chat": "3andek l7aq !", "bin": "oui" },
+        { "chat": "Machi sah !", "bin": "non" },
+        { "chat": "Ana m3ak.", "bin": "oui" },
+        { "chat": "Ma 3andekch l7aq.", "bin": "non" }
+      ],
+      "explanation": "D'accord : 3andek l7aq, ana m3ak. Pas d'accord : machi sah, ma 3andekch l7aq."
+    },
+    {
+      "id": "dz11-e9", "type": "sentenceBuilder",
+      "instruction": "Traduis : « Je pense que le couscous est meilleur que la pizza »",
+      "fr": "Je pense que le couscous est meilleur que la pizza",
+      "answer": ["nkhemmem", "belli", "ta3am", "khir", "men", "pizza"],
+      "distractors": ["m3a", "kifkif"],
+      "explanation": "Nkhemmem belli = je pense que. Khir men = mieux que."
+    },
+    {
+      "id": "dz11-e10", "type": "typeAnswer",
+      "instruction": "Écris en darija : « Tu as raison »",
+      "fr": "Tu as raison",
+      "accept": ["3andek l7aq", "3andek lhaq", "3andak l7aq"],
+      "explanation": "Mot à mot « tu as le vrai »."
+    }
+  ],
+
+  "srs": {
+    "introduce": ["dz11-nkhemmem", "dz11-hsabi", "dz11-t9oul", "dz11-l7aq", "dz11-m3ak", "dz11-sah", "dz11-yemken", "dz11-kifkif", "dz11-khir", "dz11-y3jebni"],
+    "bonus": ["dz11-zwin", "dz11-hayel", "dz11-machinormal", "dz11-wallah", "dz11-3lach", "dz11-3labali", "dz11-ga3"]
+  }
+}

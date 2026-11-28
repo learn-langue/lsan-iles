@@ -1,0 +1,280 @@
+{
+  "id": "dz-n2-l05",
+  "language": "darija",
+  "level": 2,
+  "order": 5,
+  "title": "Fe ttriq… Se déplacer en ville",
+  "goal": "Demander son chemin, comprendre « tout droit, à droite, à gauche », prendre le taxi ou le tram, dire où l'on descend et donner un rendez-vous.",
+  "estimatedMinutes": 12,
+  "regionNote": "Darija du centre (Alger). Pour « à droite / à gauche », on entend « 3la limen / 3la liser » partout ; à l'ouest, on dit aussi « 3la lisar ». Beaucoup de lieux gardent leur nom français : la Grande Poste, la fac, l'arrêt…",
+
+  "grammarNotes": [
+    {
+      "id": "dz8-g-imperatif",
+      "title": "Donner une direction : roh / rohi, dour / douri",
+      "body": "Pour guider quelqu'un, on utilise l'impératif, comme à table (koul / kouli) : roh (va, à un homme), rohi (à une femme), rohou (à plusieurs). Même chose pour dour / douri (tourne) et wqef / wqfi (arrête-toi). Le chauffeur te dira « rohi », et toi tu diras « roh » à ton cousin.",
+      "examples": [
+        { "chat": "Roh nichan, w dour 3la limen.", "fr": "Va tout droit, et tourne à droite. (à un homme)" },
+        { "chat": "Rohi nichan, w douri 3la liser.", "fr": "Va tout droit, et tourne à gauche. (à une femme)" }
+      ]
+    },
+    {
+      "id": "dz8-g-prepositions",
+      "title": "L (vers), f (dans, à), men (de, depuis)",
+      "body": "Trois petits mots suffisent pour les trajets : l = vers, à (une destination) : nrouh l lbosta ; f = dans, à (un endroit où l'on est) : rani f ttaksi ; men = de, depuis : b3id men hna (loin d'ici). Qbalt = en face de, qoddam = devant, mor = derrière.",
+      "examples": [
+        { "chat": "Nrouh l lbosta lkbira.", "fr": "Je vais à la Grande Poste." },
+        { "chat": "Dar ta3na qbalt ljame3.", "fr": "Notre maison est en face de la mosquée." },
+        { "chat": "B3id men hna ?", "fr": "C'est loin d'ici ?" }
+      ]
+    },
+    {
+      "id": "dz8-g-ki",
+      "title": "Ki = quand",
+      "body": "« Ki » relie deux actions : ki tousel (quand tu arrives), ki nhabet (quand je descends). Le verbe reste au présent, même pour parler de demain. Pour une femme, on ajoute -i : ki tousli.",
+      "examples": [
+        { "chat": "Ki tousel l ljame3, dour 3la liser.", "fr": "Quand tu arrives à la mosquée, tourne à gauche." },
+        { "chat": "Ki nousel, nab3atlek message.", "fr": "Quand j'arrive, je t'envoie un message." }
+      ]
+    }
+  ],
+
+  "vocabulary": [
+    { "id": "dz8-ttriq", "chat": "ttriq", "latin": "ṭṭriq", "ar": "الطريق", "fr": "La route, le chemin", "pos": "nom", "register": "neutre", "mnemonic": "Ttriq → « trick » : le bon chemin, c'est l'astuce pour ne pas se perdre.", "variants": ["fe ttriq (en chemin)"] },
+    { "id": "dz8-kifach", "chat": "kifach nrouh l … ?", "latin": "kifach nrouḥ l … ?", "ar": "كيفاش نروح لـ… ؟", "fr": "Comment je vais à … ?", "pos": "expression", "register": "neutre", "answer": { "chat": "roh nichan…", "fr": "Va tout droit…" }, "mnemonic": "Kifach (comment) + nrouh (je vais, vu au niveau 2) + l (vers).", "variants": ["win kayen … ? (où il y a … ?)"] },
+    { "id": "dz8-nichan", "chat": "roh nichan", "latin": "roḥ nichan", "ar": "روح نيشان", "fr": "Va tout droit", "pos": "expression", "register": "neutre", "mnemonic": "Nichan → « viser » : on vise droit devant, sans dévier.", "variants": ["rohi nichan (à une femme)"] },
+    { "id": "dz8-limen", "chat": "dour 3la limen / 3la liser", "latin": "dour ʿla limen / ʿla liser", "ar": "دور على اليمين / على اليسار", "fr": "Tourne à droite / à gauche", "pos": "expression", "register": "neutre", "mnemonic": "Limen vient de « yamin », la main droite. Liser, c'est l'autre côté : la gauche.", "variants": ["douri (à une femme)", "3la lisar (à l'ouest)"] },
+    { "id": "dz8-qrib", "chat": "qrib / b3id", "latin": "qrib / bʿid", "ar": "قريب / بعيد", "fr": "Près / loin", "pos": "adjectif", "register": "neutre", "mnemonic": "Qrib → « critique » : c'est tout près. B3id → « bide » : trop loin, c'est un bide.", "variants": ["qriba / b3ida (au féminin)", "b3id men hna (loin d'ici)"] },
+    { "id": "dz8-qbalt", "chat": "qbalt", "latin": "qbalt", "ar": "قبالة", "fr": "En face de", "pos": "mot", "register": "neutre", "mnemonic": "Qbalt → « cabale » en face de toi !", "variants": ["qbalt ljame3 (en face de la mosquée)"] },
+    { "id": "dz8-qoddam", "chat": "qoddam / mor", "latin": "qoddam / mor", "ar": "قدام / مور", "fr": "Devant / derrière", "pos": "mot", "register": "neutre", "mnemonic": "Qoddam → « commande » devant. Mor → « mur » derrière toi." },
+    { "id": "dz8-taxi", "chat": "ttaksi / ttramway", "latin": "ṭṭaksi / ttramway", "ar": "الطاكسي / الترامواي", "fr": "Le taxi / le tram", "pos": "nom", "register": "neutre", "mnemonic": "Les mêmes qu'en français, avec l'article collé : ttaksi, ttramway.", "variants": ["lmetro", "lbus"] },
+    { "id": "dz8-mo7atta", "chat": "lmo7atta", "latin": "lmoḥaṭṭa", "ar": "المحطة", "fr": "L'arrêt, la station", "pos": "nom", "register": "neutre", "mnemonic": "Mo7atta → « mots tapés » sur le panneau de la station.", "variants": ["l'arrêt (très courant)"] },
+    { "id": "dz8-wqef", "chat": "wqef hna", "latin": "wqef hna", "ar": "وقف هنا", "fr": "Arrête-toi ici !", "pos": "expression", "register": "neutre", "mnemonic": "Wqef = s'arrêter, rester debout. Le mot que tout le monde crie au chauffeur 😄", "variants": ["wqfi hna (à une femme)", "hna, llah ykhalik (ici, s'il te plaît)"] },
+    { "id": "dz8-nerkeb", "chat": "nerkeb / nhabet", "latin": "nerkeb / nhabeṭ", "ar": "نركب / نهبط", "fr": "Je monte / je descends (bus, taxi)", "pos": "verbe", "register": "neutre", "mnemonic": "Rkeb = monter (dans un véhicule, sur un cheval). Hbet = descendre : « hbet ! » se dit aussi pour « descends ! ».", "variants": ["habetni hna (dépose-moi ici)"] },
+    { "id": "dz8-tousel", "chat": "ki tousel", "latin": "ki toṣel", "ar": "كي توصل", "fr": "Quand tu arrives", "pos": "expression", "register": "neutre", "mnemonic": "Wsel = arriver. Ki = quand.", "variants": ["ki tousli (à une femme)", "ki nousel (quand j'arrive)", "wselt (je suis arrivé·e)"] },
+    { "id": "dz8-tlaft", "chat": "tlaft", "latin": "tlaft", "ar": "تلفت", "fr": "Je me suis perdu·e", "pos": "verbe", "register": "neutre", "mnemonic": "Tlef = se perdre, s'égarer. Avec -t pour « je » au passé : tlaft.", "variants": ["rani tlaft", "raki tlafti ? (tu t'es perdue ?)"] },
+    { "id": "dz8-bosta", "chat": "lbosta / sbitar", "latin": "lbosṭa / sbiṭar", "ar": "البوسطة / السبيطار", "fr": "La poste / l'hôpital", "pos": "nom", "register": "neutre", "mnemonic": "Lbosta, de l'italien « posta ». Sbitar, de l'espagnol « hospital ».", "note": "La Grande Poste d'Alger (lbosta lkbira) est un bâtiment célèbre du centre-ville et le point de rendez-vous de toute la capitale." },
+    { "id": "dz8-jame3", "chat": "ljame3", "latin": "ljameʿ", "ar": "الجامع", "fr": "La mosquée", "pos": "nom", "register": "neutre", "mnemonic": "Même racine que « jem3a » (vendredi) : le lieu où l'on se rassemble.", "note": "La mosquée du quartier sert souvent de repère pour donner son chemin." },
+    { "id": "dz8-zahma", "chat": "zahma", "latin": "zaḥma", "ar": "زحمة", "fr": "Les bouchons, la foule", "pos": "nom", "register": "neutre", "mnemonic": "Zahma → la foule qui « s'amasse » : voitures ou gens, ça bouchonne.", "variants": ["kayen zahma (il y a des bouchons)"] },
+    { "id": "dz8-dqiqa", "chat": "dqiqa / dqayeq", "latin": "dqiqa / dqayeq", "ar": "دقيقة / دقايق", "fr": "Une minute / des minutes", "pos": "nom", "register": "neutre", "mnemonic": "Même racine que « daqiq » (fin, précis) : une minute, un petit moment précis.", "variants": ["khams dqayeq (cinq minutes)"] },
+    { "id": "dz8-hna", "chat": "hna / temma", "latin": "hna / temma", "ar": "هنا / تما", "fr": "Ici / là-bas", "pos": "mot", "register": "neutre", "mnemonic": "Hna = ici, comme dans « rani hna » (je suis là). Temma = là-bas, déjà vu dans « ana nskoun temma ».", "variants": ["men hna (d'ici)"] }
+  ],
+
+  "contextPhrases": [
+    {
+      "id": "dz8-c1",
+      "chat": "Smahli khouya, kifach nrouh l lbosta lkbira ?",
+      "fr": "Excuse-moi, comment je vais à la Grande Poste ?",
+      "when": "Tu demandes ton chemin dans la rue.",
+      "with": "Un passant",
+      "register": "poli",
+      "culturalNote": "On commence toujours par « smahli » (ou « smahili » à une femme). Les gens prennent souvent le temps de t'expliquer… ou de t'accompagner jusqu'au bout de la rue !"
+    },
+    {
+      "id": "dz8-c2",
+      "chat": "Wqef hna, llah ykhalik. Hna mli7.",
+      "fr": "Arrête-toi ici, s'il te plaît. Ici, c'est bien.",
+      "when": "Tu arrives à destination en taxi.",
+      "with": "Le chauffeur de taxi",
+      "register": "poli",
+      "culturalNote": "Dans les taxis collectifs, on partage la voiture avec d'autres passagers qui vont dans la même direction, et chacun paie sa place."
+    },
+    {
+      "id": "dz8-c3",
+      "chat": "Kayen zahma, rani f ttriq !",
+      "fr": "Il y a des bouchons, je suis en route !",
+      "when": "Tu es en retard à un rendez-vous.",
+      "with": "Amis, famille",
+      "register": "familier",
+      "culturalNote": "« Rani f ttriq » est la réponse universelle quand on est en retard… même si on vient de sortir de la douche 😄"
+    },
+    {
+      "id": "dz8-c4",
+      "chat": "Ki tousel l ljame3, dour 3la liser. Dar ta3na qbalt lbosta.",
+      "fr": "Quand tu arrives à la mosquée, tourne à gauche. Notre maison est en face de la poste.",
+      "when": "Tu expliques le chemin jusque chez toi.",
+      "with": "Un ami, un invité",
+      "register": "neutre",
+      "culturalNote": "On donne rarement un numéro de rue : on guide avec des repères (la mosquée, la poste, la pharmacie, le café du coin)."
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "dz8-d1",
+      "type": "chatSim",
+      "title": "Dans le taxi avec 3ammi Saïd",
+      "contact": { "name": "3ammi Saïd", "avatar": "👨🏽‍🦳", "relation": "chauffeur de taxi", "register": "poli" },
+      "turns": [
+        { "from": "them", "chat": "Salam benti ! Win rayha ?", "fr": "Bonjour ma fille ! Où vas-tu ?" },
+        {
+          "from": "me",
+          "prompt": "Dis-lui que tu vas à la Grande Poste",
+          "options": [
+            { "chat": "Nrouh l lbosta lkbira, llah ykhalik.", "fr": "Je vais à la Grande Poste, s'il te plaît.", "score": "natural", "feedback": "Parfait : nrouh l… (je vais à…) + llah ykhalik." },
+            { "chat": "Rani f ttaksi.", "fr": "Je suis dans le taxi.", "score": "wrong", "feedback": "Il le sait déjà 😄 Il te demande où tu vas.", "reaction": { "chat": "Hhh na3ref benti ! Win rayha ?", "fr": "Haha je sais ma fille ! Où vas-tu ?" } },
+            { "chat": "Lbosta.", "fr": "La poste.", "score": "ok", "feedback": "Compréhensible, mais « nrouh l… » fait une phrase complète et polie." }
+          ]
+        },
+        { "from": "them", "chat": "Mlih. Nrouh men hna, kayen zahma f ttriq lokhra.", "fr": "D'accord. Je passe par ici, il y a des bouchons sur l'autre route." },
+        {
+          "from": "me",
+          "prompt": "Demande : « C'est loin d'ici ? »",
+          "build": {
+            "answer": ["b3id", "men", "hna", "?"],
+            "distractors": ["qrib", "temma"],
+            "fr": "C'est loin d'ici ?"
+          }
+        },
+        { "from": "them", "chat": "La, qrib ! Khams dqayeq.", "fr": "Non, c'est près ! Cinq minutes." },
+        {
+          "from": "me",
+          "prompt": "Demande-lui de s'arrêter ici, en face de la mosquée",
+          "options": [
+            { "chat": "Wqef hna, qbalt ljame3, llah ykhalik.", "fr": "Arrête-toi ici, en face de la mosquée, s'il te plaît.", "score": "natural", "feedback": "Parfait : wqef hna + qbalt (en face de)." },
+            { "chat": "Roh nichan.", "fr": "Va tout droit.", "score": "wrong", "feedback": "Tu lui demandes de continuer… alors que tu veux descendre 😅" },
+            { "chat": "Hna !", "fr": "Ici !", "score": "ok", "feedback": "Ça marche, mais ajoute « wqef » et « llah ykhalik »." }
+          ]
+        },
+        { "from": "them", "chat": "Wselna. Tlatin alf.", "fr": "On est arrivés. 300 dinars." },
+        {
+          "from": "me",
+          "prompt": "Paie et remercie-le",
+          "options": [
+            { "chat": "Hak 3ammi, ya3tik saha !", "fr": "Tenez, monsieur, merci !", "score": "natural", "feedback": "Parfait. Rappel : « tlatin alf » en centimes = 300 dinars." },
+            { "chat": "Nerkeb.", "fr": "Je monte.", "score": "wrong", "feedback": "Tu es arrivée : c'est le moment de descendre (nhabet), pas de monter !" },
+            { "chat": "Ghali bezzaf…", "fr": "C'est très cher…", "score": "ok", "feedback": "Pour un taxi, le prix se discute plutôt avant de monter, pas à l'arrivée 😉" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dz8-d2",
+      "type": "chatSim",
+      "title": "Amine t'explique le chemin",
+      "contact": { "name": "Amine", "avatar": "🧑🏻", "relation": "cousin", "register": "familier" },
+      "turns": [
+        { "from": "them", "chat": "Wesh, raki tlafti ? 😄", "fr": "Alors, tu t'es perdue ? 😄" },
+        {
+          "from": "me",
+          "prompt": "Avoue que tu t'es perdue et demande comment aller chez eux",
+          "options": [
+            { "chat": "Wah, tlaft 😅 Kifach nrouh l darkoum ?", "fr": "Oui, je me suis perdue 😅 Comment je vais chez vous ?", "score": "natural", "feedback": "Parfait : tlaft + kifach nrouh l… (darkoum = chez vous)." },
+            { "chat": "La, rani nergod.", "fr": "Non, je dors.", "score": "wrong", "feedback": "En plein trajet ? 😄", "reaction": { "chat": "F ttramway ?! 😂", "fr": "Dans le tram ?! 😂" } },
+            { "chat": "Wah.", "fr": "Oui.", "score": "ok", "feedback": "Honnête… mais demande-lui le chemin !" }
+          ]
+        },
+        { "from": "them", "chat": "Habti f lmo7atta ta3 ljame3. Men ba3d rohi nichan, w douri 3la limen.", "fr": "Descends à l'arrêt de la mosquée. Ensuite va tout droit, et tourne à droite." },
+        {
+          "from": "me",
+          "prompt": "Vérifie : « Je tourne à droite derrière la mosquée ? »",
+          "build": {
+            "answer": ["ndour", "3la", "limen", "mor", "ljame3", "?"],
+            "distractors": ["liser", "qoddam"],
+            "fr": "Je tourne à droite derrière la mosquée ?"
+          }
+        },
+        { "from": "them", "chat": "Wah ! Dar ta3na qbalt lbosta 😉", "fr": "Oui ! Notre maison est en face de la poste 😉" },
+        {
+          "from": "me",
+          "prompt": "Dis-lui que tu lui enverras un message quand tu arrives",
+          "options": [
+            { "chat": "Mlih, ki nousel nab3atlek message !", "fr": "OK, quand j'arrive je t'envoie un message !", "score": "natural", "feedback": "Parfait : ki nousel = quand j'arrive." },
+            { "chat": "Dar ta3na qbalt lbosta.", "fr": "Notre maison est en face de la poste.", "score": "wrong", "feedback": "Tu répètes sa phrase, comme si c'était ta maison 😄" },
+            { "chat": "Ok.", "fr": "Ok.", "score": "ok", "feedback": "Ça passe entre cousins, mais une phrase en darija, c'est mieux !" }
+          ]
+        },
+        { "from": "them", "chat": "Nestennak ! 🙌", "fr": "Je t'attends ! 🙌" }
+      ]
+    }
+  ],
+
+  "exercises": [
+    { "id": "dz8-e1", "type": "matchPairs", "instruction": "Relie chaque mot à sa traduction", "pairs": ["dz8-ttriq", "dz8-nichan", "dz8-qrib", "dz8-qbalt", "dz8-taxi", "dz8-bosta"] },
+    {
+      "id": "dz8-e2", "type": "mcq",
+      "instruction": "« Dour 3la liser » veut dire…",
+      "options": ["Tourne à gauche", "Tourne à droite", "Va tout droit"], "answer": "Tourne à gauche",
+      "explanation": "Liser = gauche, limen = droite. Tout droit, c'est « nichan »."
+    },
+    {
+      "id": "dz8-e3", "type": "hiddenDigit",
+      "instruction": "Quel chiffre manque ? (3 = ع, 7 = ح)",
+      "items": [
+        { "masked": "lmo_atta", "answer": "7", "full": "lmo7atta" },
+        { "masked": "dour _la limen", "answer": "3", "full": "dour 3la limen" },
+        { "masked": "b_id", "answer": "3", "full": "b3id" },
+        { "masked": "ljame_", "answer": "3", "full": "ljame3" }
+      ],
+      "options": ["3", "7", "9"]
+    },
+    {
+      "id": "dz8-e4", "type": "mcq",
+      "instruction": "À Alger, « lbosta lkbira » (la Grande Poste), c'est…",
+      "options": ["Un bâtiment célèbre du centre-ville, point de rendez-vous", "Le bureau de poste de ton quartier", "La gare routière"], "answer": "Un bâtiment célèbre du centre-ville, point de rendez-vous",
+      "explanation": "La Grande Poste, de style néo-mauresque, est l'un des repères les plus connus d'Alger."
+    },
+    {
+      "id": "dz8-e5", "type": "cloze",
+      "instruction": "Amine guide Lina. Complète.",
+      "lines": [
+        { "who": "Amine → Lina", "chat": "{{1}} nichan, w {{2}} 3la limen." }
+      ],
+      "blanks": {
+        "1": { "options": ["Rohi", "Roh", "Rohou"], "answer": "Rohi", "hint": "Il parle à Lina, une femme : -i." },
+        "2": { "options": ["douri", "dour", "ndour"], "answer": "douri", "hint": "Toujours à une femme : -i." }
+      },
+      "explanation": "À une femme, l'impératif prend -i : rohi, douri, wqfi."
+    },
+    {
+      "id": "dz8-e6", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Tu expliques le chemin à ton cousin Amine.",
+      "tokens": ["Rohi", "nichan", ",", "w", "dour", "3la", "limen", "."],
+      "intruderIndex": 0, "fix": "Roh",
+      "explanation": "Amine est un homme : « roh nichan » (rohi, c'est pour une femme)."
+    },
+    {
+      "id": "dz8-e7", "type": "registerHunt",
+      "instruction": "Un mot d'arabe littéraire s'est glissé. Touche-le.",
+      "tokens": ["Ittajih", "nichan", ",", "w", "dour", "3la", "limen", "."],
+      "intruderIndex": 0, "fix": "Roh",
+      "explanation": "« Ittajih » (dirige-toi) est de l'arabe littéraire. En darija : « roh »."
+    },
+    {
+      "id": "dz8-e8", "type": "registerSort",
+      "instruction": "Qui dit ça ?",
+      "bins": [
+        { "id": "taxi", "label": "3ammi Saïd, le chauffeur", "avatar": "👨🏽‍🦳" },
+        { "id": "lina", "label": "Lina, la passagère", "avatar": "🙋🏻‍♀️" }
+      ],
+      "items": [
+        { "chat": "Win rayha, benti ?", "bin": "taxi" },
+        { "chat": "Wqef hna, llah ykhalik.", "bin": "lina" },
+        { "chat": "Wselna, tlatin alf.", "bin": "taxi" },
+        { "chat": "B3id men hna ?", "bin": "lina" }
+      ],
+      "explanation": "Le chauffeur demande la destination et annonce le prix. La passagère demande la distance et où s'arrêter."
+    },
+    {
+      "id": "dz8-e9", "type": "sentenceBuilder",
+      "instruction": "Traduis : « Quand tu arrives à la poste, tourne à gauche » (à un homme)",
+      "fr": "Quand tu arrives à la poste, tourne à gauche",
+      "answer": ["ki", "tousel", "l", "lbosta", ",", "dour", "3la", "liser"],
+      "distractors": ["limen", "douri"],
+      "explanation": "Ki = quand. Liser = gauche (limen = droite). À un homme : dour (douri, c'est pour une femme)."
+    },
+    {
+      "id": "dz8-e10", "type": "typeAnswer",
+      "instruction": "Écris en darija : « Je me suis perdu·e »",
+      "fr": "Je me suis perdu·e",
+      "accept": ["tlaft", "rani tlaft"],
+      "explanation": "Tlaft = je me suis perdu·e. On entend aussi « rani tlaft »."
+    }
+  ],
+
+  "srs": {
+    "introduce": ["dz8-ttriq", "dz8-kifach", "dz8-nichan", "dz8-limen", "dz8-qrib", "dz8-taxi", "dz8-wqef", "dz8-nerkeb", "dz8-tousel", "dz8-tlaft"],
+    "bonus": ["dz8-qbalt", "dz8-qoddam", "dz8-mo7atta", "dz8-bosta", "dz8-jame3", "dz8-zahma", "dz8-dqiqa", "dz8-hna"]
+  }
+}

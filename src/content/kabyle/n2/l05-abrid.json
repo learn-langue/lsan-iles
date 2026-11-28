@@ -1,0 +1,282 @@
+{
+  "id": "kab-n2-l05",
+  "language": "kabyle",
+  "level": 2,
+  "order": 5,
+  "title": "Deg webrid… Se déplacer en ville",
+  "goal": "Demander son chemin, comprendre « tout droit, à droite, à gauche », prendre le taxi ou le tram, dire où l'on descend et donner un rendez-vous.",
+  "estimatedMinutes": 12,
+  "regionNote": "Kabyle courant de Grande Kabylie. Pour les transports, on garde souvent les mots français ou arabes (ṭṭaksi, lkar, ṭṭramway, lbusṭa). Pour « à droite / à gauche », on dit aussi « ɣer tama tayeffust / tazelmaḍt ».",
+
+  "grammarNotes": [
+    {
+      "id": "kab8-g-imperatif",
+      "title": "Donner une direction : une seule forme pour un homme et une femme",
+      "body": "Comme à table (ečč, qqim), l'impératif est le même pour un homme et une femme : kemmel (continue), zzi (tourne), ḥbes (arrête-toi), ṣubb (descends). À plusieurs, on ajoute -et : kemmlet, ḥebset.",
+      "examples": [
+        { "text": "Kemmel srid, syin zzi ɣer uyeffus.", "fr": "Continue tout droit, puis tourne à droite." },
+        { "text": "Ḥebset dagi !", "fr": "Arrêtez-vous ici ! (à plusieurs)" }
+      ]
+    },
+    {
+      "id": "kab8-g-annexion",
+      "title": "Après ɣer, s, deg : le nom change de début",
+      "body": "Après une préposition, beaucoup de noms changent leur première voyelle (« état d'annexion ») : ayeffus → ɣer uyeffus (à droite), azelmaḍ → ɣer uzelmaḍ (à gauche), aḍar → s uḍar (à pied), abrid → deg webrid (en chemin), tamezgida → ɣer tmezgida (vers la mosquée). Tu l'as déjà vu avec axxam → deg uxxam.",
+      "examples": [
+        { "text": "Ad nṛuḥ s uḍar.", "fr": "On y va à pied." },
+        { "text": "Aql-i deg webrid !", "fr": "Je suis en route !" }
+      ]
+    },
+    {
+      "id": "kab8-g-mi",
+      "title": "Mi ara = quand (pour une action à venir)",
+      "body": "« Mi ara » + verbe veut dire « quand » pour le futur : mi ara tawḍeḍ (quand tu arriveras), mi ara awḍeɣ (quand j'arriverai). Tu l'as croisé dans « sexsi tafat mi ara teffɣeḍ ».",
+      "examples": [
+        { "text": "Mi ara tawḍeḍ ɣer tmezgida, zzi ɣer uzelmaḍ.", "fr": "Quand tu arriveras à la mosquée, tourne à gauche." },
+        { "text": "Mi ara awḍeɣ, ad am-d-aruɣ.", "fr": "Quand j'arriverai, je t'écrirai. (à une femme)" }
+      ]
+    }
+  ],
+
+  "vocabulary": [
+    { "id": "kab8-abrid", "text": "abrid", "ascii": "abrid", "fr": "La route, le chemin", "pos": "nom", "register": "neutre", "mnemonic": "Abrid → « à brides » : on tient les rênes sur la route.", "variants": ["deg webrid (en chemin)", "iberdan (des routes)"] },
+    { "id": "kab8-amek", "text": "amek ara awḍeɣ ɣer … ?", "ascii": "amek ara awdegh gher … ?", "fr": "Comment j'arrive à … ?", "pos": "expression", "register": "neutre", "answer": { "text": "kemmel srid…", "fr": "Continue tout droit…" }, "mnemonic": "Amek (comment) + ara (futur dans une question) + awḍeɣ (j'arrive).", "variants": ["anda tella lbusṭa ? (où est la poste ?)"] },
+    { "id": "kab8-srid", "text": "kemmel srid", "ascii": "kemmel srid", "fr": "Continue tout droit", "pos": "expression", "register": "neutre", "mnemonic": "Kemmel = continue, achève. Srid = tout droit, directement." },
+    { "id": "kab8-zzi", "text": "zzi ɣer uyeffus / ɣer uzelmaḍ", "ascii": "zzi gher uyeffus / gher uzelmad", "fr": "Tourne à droite / à gauche", "pos": "expression", "register": "neutre", "mnemonic": "Ayeffus (droite) → « y'a fusée » qui part à droite. Azelmaḍ (gauche) → « à Zelma », sa voisine de gauche.", "variants": ["ayeffus / azelmaḍ (droite / gauche)"] },
+    { "id": "kab8-qrib", "text": "qrib / yebɛed", "ascii": "qrib / yeb3ed", "fr": "C'est près / c'est loin", "pos": "expression", "register": "neutre", "mnemonic": "Les mêmes racines qu'en darija (qrib, b3id).", "variants": ["yebɛed syagi ? (c'est loin d'ici ?)"] },
+    { "id": "kab8-zdat", "text": "zdat / deffir", "ascii": "zdat / deffir", "fr": "Devant, en face de / derrière", "pos": "mot", "register": "neutre", "mnemonic": "Zdat, vu dans « zdat tḥanut » (devant la boutique). Deffir → « défilé » qui passe derrière." },
+    { "id": "kab8-taksi", "text": "ṭṭaksi / ṭṭramway", "ascii": "ttaksi / ttramway", "fr": "Le taxi / le tram", "pos": "nom", "register": "neutre", "mnemonic": "Les mêmes qu'en français, avec un ṭ emphatique." },
+    { "id": "kab8-lkar", "text": "lkar", "ascii": "lkar", "fr": "Le car, le bus", "pos": "nom", "register": "neutre", "mnemonic": "Du français « le car ».", "note": "Pour monter au village, on prend souvent le car ou un taxi collectif depuis la gare de la ville." },
+    { "id": "kab8-hbes", "text": "ḥbes dagi", "ascii": "hbes dagi", "fr": "Arrête-toi ici !", "pos": "expression", "register": "neutre", "mnemonic": "Ḥbes = arrête, bloque. Dagi = ici.", "variants": ["ḥebset (à plusieurs)"] },
+    { "id": "kab8-ali", "text": "ad aliɣ / ad ṣubbeɣ", "ascii": "ad aligh / ad subbegh", "fr": "Je vais monter / je vais descendre (bus, taxi)", "pos": "verbe", "register": "neutre", "mnemonic": "Ali = monter (comme on monte au village). Ṣubb = descendre : « ṣubb-d ! » (descends !).", "variants": ["ṣubb dagi (descends ici)"] },
+    { "id": "kab8-mi", "text": "mi ara tawḍeḍ", "ascii": "mi ara tawded", "fr": "Quand tu arriveras", "pos": "expression", "register": "neutre", "mnemonic": "Mi ara = quand (futur). Awḍ = arriver : t…eḍ pour « tu ».", "variants": ["mi ara awḍeɣ (quand j'arriverai)"] },
+    { "id": "kab8-ssin", "text": "ur ssineɣ ara abrid", "ascii": "ur ssinegh ara abrid", "fr": "Je ne connais pas le chemin", "pos": "expression", "register": "neutre", "mnemonic": "Ssin = connaître. Encore le sandwich ur … ara.", "variants": ["tessneḍ abrid ? (tu connais le chemin ?)"] },
+    { "id": "kab8-busta", "text": "lbusṭa / sbiṭar", "ascii": "lbusta / sbitar", "fr": "La poste / l'hôpital", "pos": "nom", "register": "neutre", "mnemonic": "Les mêmes qu'en darija : de l'italien « posta » et de l'espagnol « hospital »." },
+    { "id": "kab8-tamezgida", "text": "tamezgida", "ascii": "tamezgida", "fr": "La mosquée", "pos": "nom", "register": "neutre", "mnemonic": "Tamezgida → « ta mosquée », presque le même mot !", "note": "La mosquée du quartier ou du village sert souvent de repère pour donner son chemin.", "variants": ["lǧameɛ", "ɣer tmezgida (vers la mosquée)"] },
+    { "id": "kab8-udar", "text": "s uḍar", "ascii": "s udar", "fr": "À pied", "pos": "expression", "register": "neutre", "mnemonic": "Aḍar = le pied. Après « s », il devient uḍar.", "variants": ["ad nṛuḥ s uḍar (on y va à pied)"] },
+    { "id": "kab8-dagi", "text": "dagi / dinna", "ascii": "dagi / dinna", "fr": "Ici / là-bas", "pos": "mot", "register": "neutre", "mnemonic": "Dagi → « d'ici ». Dinna → « dîner là-bas ».", "variants": ["syagi (d'ici)"] },
+    { "id": "kab8-tadqiqt", "text": "tadqiqt / tidqiqin", "ascii": "tadqiqt / tidqiqin", "fr": "Une minute / des minutes", "pos": "nom", "register": "neutre", "mnemonic": "La même racine que « dqiqa » en darija, habillée en ta…t.", "variants": ["xemsa n tedqiqin (cinq minutes)"] }
+  ],
+
+  "contextPhrases": [
+    {
+      "id": "kab8-c1",
+      "text": "Ssmeḥ-iyi, amek ara awḍeɣ ɣer lbusṭa ?",
+      "fr": "Excuse-moi, comment j'arrive à la poste ?",
+      "when": "Tu demandes ton chemin dans la rue.",
+      "with": "Un passant",
+      "register": "poli",
+      "culturalNote": "On commence toujours par « ssmeḥ-iyi ». Les gens prennent souvent le temps de t'expliquer… ou de t'accompagner jusqu'au bout de la rue !"
+    },
+    {
+      "id": "kab8-c2",
+      "text": "Ḥbes dagi, ttxil-k. Dagi i lhan.",
+      "fr": "Arrête-toi ici, s'il te plaît. Ici, c'est bien.",
+      "when": "Tu arrives à destination en taxi.",
+      "with": "Le chauffeur de taxi (à une femme : ttxil-m)",
+      "register": "poli",
+      "culturalNote": "Dans les taxis collectifs, on partage la voiture avec d'autres passagers qui vont dans la même direction, et chacun paie sa place."
+    },
+    {
+      "id": "kab8-c3",
+      "text": "Aql-i deg webrid !",
+      "fr": "Je suis en route !",
+      "when": "Tu es en retard à un rendez-vous.",
+      "with": "Amis, famille",
+      "register": "familier",
+      "culturalNote": "La réponse universelle quand on est en retard… même si on vient de sortir de la douche 😄"
+    },
+    {
+      "id": "kab8-c4",
+      "text": "Mi ara tawḍeḍ ɣer tmezgida, zzi ɣer uzelmaḍ. Axxam-nneɣ zdat lbusṭa.",
+      "fr": "Quand tu arriveras à la mosquée, tourne à gauche. Notre maison est en face de la poste.",
+      "when": "Tu expliques le chemin jusque chez toi.",
+      "with": "Un ami, un invité",
+      "register": "neutre",
+      "culturalNote": "On donne rarement un numéro de rue : on guide avec des repères (la mosquée, la poste, la fontaine du village, le café)."
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "kab8-d1",
+      "type": "chatSim",
+      "title": "Dans le taxi avec Dda Saɛid",
+      "contact": { "name": "Dda Saɛid", "avatar": "👨🏽‍🦳", "relation": "chauffeur de taxi", "register": "poli" },
+      "turns": [
+        { "from": "them", "text": "Azul a yelli ! Anda ara tṛuḥeḍ ?", "fr": "Bonjour ma fille ! Où vas-tu ?" },
+        {
+          "from": "me",
+          "prompt": "Dis-lui que tu vas à la grande poste",
+          "options": [
+            { "text": "Ad ṛuḥeɣ ɣer lbusṭa tameqqrant, ttxil-k.", "fr": "Je vais à la grande poste, s'il te plaît.", "score": "natural", "feedback": "Parfait : ad ṛuḥeɣ ɣer… + ttxil-k (à un homme)." },
+            { "text": "Aql-i deg ṭṭaksi.", "fr": "Je suis dans le taxi.", "score": "wrong", "feedback": "Il le sait déjà 😄 Il te demande où tu vas.", "reaction": { "text": "Hhh, ẓriɣ a yelli ! Anda ara tṛuḥeḍ ?", "fr": "Haha, je sais ma fille ! Où vas-tu ?" } },
+            { "text": "Lbusṭa.", "fr": "La poste.", "score": "ok", "feedback": "Compréhensible, mais une phrase avec « ad ṛuḥeɣ ɣer… » est plus polie." }
+          ]
+        },
+        { "from": "them", "text": "Ihi. Ad nɛeddi syagi, abrid nniḍen yeččur d tumubilin.", "fr": "D'accord. On passe par ici, l'autre route est pleine de voitures." },
+        {
+          "from": "me",
+          "prompt": "Demande : « C'est loin d'ici ? »",
+          "build": {
+            "answer": ["yebɛed", "syagi", "?"],
+            "distractors": ["qrib", "dinna"],
+            "text": "Yebɛed syagi ?",
+            "fr": "C'est loin d'ici ?"
+          }
+        },
+        { "from": "them", "text": "Ala, qrib ! Xemsa n tedqiqin.", "fr": "Non, c'est près ! Cinq minutes." },
+        {
+          "from": "me",
+          "prompt": "Demande-lui de s'arrêter ici, devant la mosquée",
+          "options": [
+            { "text": "Ḥbes dagi, zdat tmezgida, ttxil-k.", "fr": "Arrête-toi ici, devant la mosquée, s'il te plaît.", "score": "natural", "feedback": "Parfait : ḥbes dagi + zdat tmezgida." },
+            { "text": "Kemmel srid.", "fr": "Continue tout droit.", "score": "wrong", "feedback": "Tu lui demandes de continuer… alors que tu veux descendre 😅" },
+            { "text": "Dagi !", "fr": "Ici !", "score": "ok", "feedback": "Ça marche, mais ajoute « ḥbes » et « ttxil-k »." }
+          ]
+        },
+        { "from": "them", "text": "Newweḍ. Tlatin alef.", "fr": "On est arrivés. 300 dinars." },
+        {
+          "from": "me",
+          "prompt": "Paie et remercie-le",
+          "options": [
+            { "text": "Ṭṭef a Dda Saɛid, tanemmirt-ik !", "fr": "Tenez, Dda Saïd, merci !", "score": "natural", "feedback": "Parfait, avec -ik pour un homme. Rappel : « tlatin alef » en centimes = 300 dinars." },
+            { "text": "Ad aliɣ.", "fr": "Je vais monter.", "score": "wrong", "feedback": "Tu es arrivée : c'est le moment de descendre (ad ṣubbeɣ), pas de monter !" },
+            { "text": "Yeɣla aṭas…", "fr": "C'est très cher…", "score": "ok", "feedback": "Pour un taxi, le prix se discute plutôt avant de monter, pas à l'arrivée 😉" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kab8-d2",
+      "type": "chatSim",
+      "title": "Massi t'explique le chemin",
+      "contact": { "name": "Massi", "avatar": "🧑🏻", "relation": "cousin", "register": "familier" },
+      "turns": [
+        { "from": "them", "text": "Ihi, ur tessineḍ ara abrid ? 😄", "fr": "Alors, tu ne connais pas le chemin ? 😄" },
+        {
+          "from": "me",
+          "prompt": "Avoue-le et demande comment arriver chez eux",
+          "options": [
+            { "text": "Ih, ur ssineɣ ara abrid 😅 Amek ara d-awḍeɣ ɣur-wen ?", "fr": "Oui, je ne connais pas le chemin 😅 Comment j'arrive chez vous ?", "score": "natural", "feedback": "Parfait : ur ssineɣ ara + amek ara d-awḍeɣ (ɣur-wen = chez vous)." },
+            { "text": "Ala, ṭṭseɣ.", "fr": "Non, je dors.", "score": "wrong", "feedback": "En plein trajet ? 😄", "reaction": { "text": "Deg ṭṭramway ?! 😂", "fr": "Dans le tram ?! 😂" } },
+            { "text": "Ih.", "fr": "Oui.", "score": "ok", "feedback": "Honnête… mais demande-lui le chemin !" }
+          ]
+        },
+        { "from": "them", "text": "Ṣubb deg lmaḥeṭṭa n tmezgida. Syin kemmel srid, zzi ɣer uyeffus.", "fr": "Descends à l'arrêt de la mosquée. Ensuite continue tout droit, tourne à droite." },
+        {
+          "from": "me",
+          "prompt": "Vérifie : « Je tourne à droite derrière la mosquée ? »",
+          "build": {
+            "answer": ["ad", "zziɣ", "ɣer", "uyeffus", "deffir", "tmezgida", "?"],
+            "distractors": ["uzelmaḍ", "zdat"],
+            "text": "Ad zziɣ ɣer uyeffus deffir tmezgida ?",
+            "fr": "Je tourne à droite derrière la mosquée ?"
+          }
+        },
+        { "from": "them", "text": "Ih ! Axxam-nneɣ zdat lbusṭa 😉", "fr": "Oui ! Notre maison est en face de la poste 😉" },
+        {
+          "from": "me",
+          "prompt": "Dis-lui que tu lui écriras quand tu arriveras",
+          "options": [
+            { "text": "Ihi, mi ara awḍeɣ ad ak-d-aruɣ !", "fr": "OK, quand j'arriverai je t'écrirai !", "score": "natural", "feedback": "Parfait : mi ara awḍeɣ = quand j'arriverai, ak = à toi (un homme)." },
+            { "text": "Axxam-nneɣ zdat lbusṭa.", "fr": "Notre maison est en face de la poste.", "score": "wrong", "feedback": "Tu répètes sa phrase, comme si c'était ta maison 😄" },
+            { "text": "Ok.", "fr": "Ok.", "score": "ok", "feedback": "Ça passe entre cousins, mais une phrase en kabyle, c'est mieux !" }
+          ]
+        },
+        { "from": "them", "text": "Ad kem-rǧuɣ ! 🙌", "fr": "Je t'attends ! 🙌" }
+      ]
+    }
+  ],
+
+  "exercises": [
+    { "id": "kab8-e1", "type": "matchPairs", "instruction": "Relie chaque mot à sa traduction", "pairs": ["kab8-abrid", "kab8-srid", "kab8-qrib", "kab8-zdat", "kab8-taksi", "kab8-busta"] },
+    {
+      "id": "kab8-e2", "type": "mcq",
+      "instruction": "« Zzi ɣer uzelmaḍ » veut dire…",
+      "options": ["Tourne à gauche", "Tourne à droite", "Continue tout droit"], "answer": "Tourne à gauche",
+      "explanation": "Azelmaḍ = gauche, ayeffus = droite. Tout droit, c'est « srid »."
+    },
+    {
+      "id": "kab8-e3", "type": "letterHunt",
+      "instruction": "Quelle lettre kabyle manque ?",
+      "items": [
+        { "masked": "_bes dagi", "answer": "ḥ", "full": "ḥbes dagi" },
+        { "masked": "ɣer uzelma_", "answer": "ḍ", "full": "ɣer uzelmaḍ" },
+        { "masked": "yeb_ed", "answer": "ɛ", "full": "yebɛed" },
+        { "masked": "ad awḍe_", "answer": "ɣ", "full": "ad awḍeɣ" }
+      ],
+      "options": ["ḥ", "ḍ", "ɛ", "ɣ", "h"]
+    },
+    {
+      "id": "kab8-e4", "type": "mcq",
+      "instruction": "Pour dire au chauffeur « Arrête-toi ici, s'il te plaît », tu dis…",
+      "options": ["Ḥbes dagi, ttxil-k.", "Kemmel srid, ttxil-k.", "Ad aliɣ dagi."], "answer": "Ḥbes dagi, ttxil-k.",
+      "explanation": "Ḥbes = arrête-toi. Kemmel srid = continue tout droit. Ad aliɣ = je vais monter."
+    },
+    {
+      "id": "kab8-e5", "type": "cloze",
+      "instruction": "Massi guide Lina. Complète.",
+      "lines": [
+        { "who": "Massi → Lina", "text": "Mi ara tawḍeḍ ɣer {{1}} , zzi ɣer {{2}} ." }
+      ],
+      "blanks": {
+        "1": { "options": ["tmezgida", "tamezgida", "mezgida"], "answer": "tmezgida", "hint": "Après « ɣer », tamezgida devient tmezgida." },
+        "2": { "options": ["uyeffus", "ayeffus", "yeffus"], "answer": "uyeffus", "hint": "Après « ɣer », ayeffus devient uyeffus." }
+      },
+      "explanation": "Après une préposition, le nom passe à l'état d'annexion : tamezgida → tmezgida, ayeffus → uyeffus."
+    },
+    {
+      "id": "kab8-e6", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Tu parles à Dda Saɛid, le chauffeur.",
+      "tokens": ["Ḥbes", "dagi", ",", "ttxil-m", "."],
+      "intruderIndex": 3, "fix": "ttxil-k",
+      "explanation": "Dda Saɛid est un homme : ttxil-k (ttxil-m, c'est pour une femme)."
+    },
+    {
+      "id": "kab8-e7", "type": "genreHunt",
+      "instruction": "Il y a une erreur après la préposition. Touche le mot fautif.",
+      "context": "Tu dis « Tourne à droite ».",
+      "tokens": ["Zzi", "ɣer", "ayeffus", "."],
+      "intruderIndex": 2, "fix": "uyeffus",
+      "explanation": "Après « ɣer », ayeffus passe à l'état d'annexion : « zzi ɣer uyeffus »."
+    },
+    {
+      "id": "kab8-e8", "type": "registerSort",
+      "instruction": "Qui dit ça ?",
+      "bins": [
+        { "id": "taxi", "label": "Dda Saɛid, le chauffeur", "avatar": "👨🏽‍🦳" },
+        { "id": "lina", "label": "Lina, la passagère", "avatar": "🙋🏻‍♀️" }
+      ],
+      "items": [
+        { "text": "Anda ara tṛuḥeḍ, a yelli ?", "bin": "taxi" },
+        { "text": "Ḥbes dagi, ttxil-k.", "bin": "lina" },
+        { "text": "Newweḍ, tlatin alef.", "bin": "taxi" },
+        { "text": "Yebɛed syagi ?", "bin": "lina" }
+      ],
+      "explanation": "Le chauffeur demande la destination et annonce le prix. La passagère demande la distance et où s'arrêter."
+    },
+    {
+      "id": "kab8-e9", "type": "sentenceBuilder",
+      "instruction": "Traduis : « Quand tu arriveras à la poste, tourne à gauche »",
+      "fr": "Quand tu arriveras à la poste, tourne à gauche",
+      "answer": ["mi", "ara", "tawḍeḍ", "ɣer", "lbusṭa", ",", "zzi", "ɣer", "uzelmaḍ"],
+      "distractors": ["uyeffus", "awḍeɣ"],
+      "explanation": "Mi ara + verbe = quand (futur). Azelmaḍ = gauche, devenu uzelmaḍ après « ɣer »."
+    },
+    {
+      "id": "kab8-e10", "type": "typeAnswer",
+      "instruction": "Écris en kabyle : « Je ne connais pas le chemin »",
+      "fr": "Je ne connais pas le chemin",
+      "accept": ["ur ssineɣ ara abrid"],
+      "asciiTolerance": true,
+      "explanation": "Le sandwich ur … ara autour de ssineɣ (je connais). Sans clavier kabyle, « ur ssinegh ara abrid » est accepté."
+    }
+  ],
+
+  "srs": {
+    "introduce": ["kab8-abrid", "kab8-amek", "kab8-srid", "kab8-zzi", "kab8-qrib", "kab8-taksi", "kab8-hbes", "kab8-ali", "kab8-mi", "kab8-ssin"],
+    "bonus": ["kab8-zdat", "kab8-lkar", "kab8-busta", "kab8-tamezgida", "kab8-udar", "kab8-dagi", "kab8-tadqiqt"]
+  }
+}

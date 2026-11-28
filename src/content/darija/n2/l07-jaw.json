@@ -1,0 +1,269 @@
+{
+  "id": "dz-n2-l07",
+  "language": "darija",
+  "level": 2,
+  "order": 7,
+  "title": "Kifach ljaw ? La météo et les vêtements",
+  "goal": "Dire le temps qu'il fait, parler des saisons, dire si l'on a chaud ou froid, nommer les vêtements du quotidien et faire une phrase avec « si ».",
+  "estimatedMinutes": 12,
+  "regionNote": "Darija du centre. « Chta » veut dire à la fois la pluie et l'hiver. Beaucoup de vêtements viennent du français (jakita, tricot) ou de l'espagnol (sabbat, de « zapato »).",
+
+  "grammarNotes": [
+    {
+      "id": "dz10-g-rah",
+      "title": "La météo avec rah / rahi",
+      "body": "Pour le temps qu'il fait, on reprend rah (il est) et rahi (elle est) : rah lberd (il fait froid, mot à mot « le froid est là »), rahi skhana (il fait chaud), rahi tsobb (il pleut, « elle verse »). Ljaw (le temps, l'ambiance) est masculin : ljaw mli7 (il fait beau), ljaw khayeb (il fait mauvais).",
+      "examples": [
+        { "chat": "Lyoum rah lberd bezzaf.", "fr": "Aujourd'hui il fait très froid." },
+        { "chat": "Rahi tsobb, ma tkhrojch !", "fr": "Il pleut, ne sors pas !" }
+      ]
+    },
+    {
+      "id": "dz10-g-lbes",
+      "title": "S'habiller : nelbes, lbes / lbsi",
+      "body": "Lbes = mettre un vêtement, s'habiller. Nelbes (je mets), et à l'impératif : lbes (à un homme), lbsi (à une femme), lebsou (à plusieurs). Le vêtement suit directement : lbsi kabbot (mets un manteau).",
+      "examples": [
+        { "chat": "Lbsi kabbot, rah lberd !", "fr": "Mets un manteau, il fait froid ! (à une femme)" },
+        { "chat": "Nelbes serwal w qmija.", "fr": "Je mets un pantalon et une chemise." }
+      ]
+    },
+    {
+      "id": "dz10-g-ida",
+      "title": "Ida = si",
+      "body": "Pour une condition, on commence par ida (si), puis le présent : ida tsobb, nddi mdhalla (s'il pleut, je prends le parapluie). Ne pas confondre avec ki (quand) : ki tousel = quand tu arrives (c'est sûr) ; ida tsobb = s'il pleut (peut-être).",
+      "examples": [
+        { "chat": "Ida tsobb, nab9aw f ddar.", "fr": "S'il pleut, on reste à la maison." },
+        { "chat": "Ida ljaw mli7, nrouhou l lbhar.", "fr": "S'il fait beau, on va à la plage." }
+      ]
+    }
+  ],
+
+  "vocabulary": [
+    { "id": "dz10-kifach", "chat": "kifach ljaw ?", "latin": "kifach ljaw ?", "ar": "كيفاش الجو؟", "fr": "Quel temps fait-il ?", "pos": "expression", "register": "neutre", "answer": { "chat": "ljaw mli7 / ljaw khayeb", "fr": "Il fait beau / il fait mauvais" }, "mnemonic": "Kifach (comment) + ljaw (le temps, l'ambiance). On dit aussi « ljaw mli7 » d'une bonne ambiance entre amis !" },
+    { "id": "dz10-mli7", "chat": "ljaw mli7 / ljaw khayeb", "latin": "ljaw mliḥ / ljaw khayeb", "ar": "الجو مليح / الجو خايب", "fr": "Il fait beau / il fait mauvais", "pos": "expression", "register": "neutre", "mnemonic": "Mli7 = bien (rani mli7). Khayeb = moche, mauvais : « khayeb » sonne comme « cafard »." },
+    { "id": "dz10-lberd", "chat": "rahi skhana / rah lberd", "latin": "rahi skhana / rah lberd", "ar": "راهي سخانة / راه البرد", "fr": "Il fait chaud / il fait froid", "pos": "expression", "register": "neutre", "mnemonic": "Skhana = la chaleur (et la fièvre, leçon de la santé). Lberd, vu dans « darbni lberd » (j'ai pris froid)." },
+    { "id": "dz10-chta", "chat": "chta / chems", "latin": "chta / chems", "ar": "شتا / شمس", "fr": "La pluie (et l'hiver) / le soleil", "pos": "nom", "register": "neutre", "mnemonic": "Chta → « chut, ça tombe » : la pluie. Chems → « Shams », le soleil, comme le prénom.", "note": "« Chta » désigne à la fois la pluie et l'hiver, la saison des pluies." },
+    { "id": "dz10-tsobb", "chat": "rahi tsobb", "latin": "rahi tṣobb", "ar": "راهي تصب", "fr": "Il pleut (mot à mot « ça verse »)", "pos": "expression", "register": "neutre", "mnemonic": "Sobb = verser : la pluie se verse du ciel.", "variants": ["sabbet lyoum (il a plu aujourd'hui)"] },
+    { "id": "dz10-rih", "chat": "rih", "latin": "riḥ", "ar": "ريح", "fr": "Le vent", "pos": "nom", "register": "neutre", "mnemonic": "Rih → « rire » du vent qui siffle.", "variants": ["kayen rih (il y a du vent)"] },
+    { "id": "dz10-ttelj", "chat": "ttelj", "latin": "ttelj", "ar": "الثلج", "fr": "La neige", "pos": "nom", "register": "neutre", "mnemonic": "Ttelj → « tel gel » : la neige.", "note": "Il neige chaque hiver sur les montagnes du Djurdjura, de Chréa ou des Aurès." },
+    { "id": "dz10-fsoul", "chat": "sif / rbi3 / khrif", "latin": "ṣif / rbiʿ / khrif", "ar": "صيف / ربيع / خريف", "fr": "L'été / le printemps / l'automne", "pos": "nom", "register": "neutre", "mnemonic": "Rbi3 → le printemps, comme le prénom Rabia. Khrif → « griffe » des feuilles mortes.", "variants": ["chta (l'hiver)", "f sif (en été)"] },
+    { "id": "dz10-nelbes", "chat": "nelbes", "latin": "nelbes", "ar": "نلبس", "fr": "Je mets (un vêtement), je m'habille", "pos": "verbe", "register": "neutre", "mnemonic": "Lebsa = la tenue. Nelbes = je m'habille.", "variants": ["lbes / lbsi (habille-toi, homme / femme)"] },
+    { "id": "dz10-hwayej", "chat": "hwayej", "latin": "ḥwayej", "ar": "حوايج", "fr": "Les vêtements, les affaires", "pos": "nom", "register": "neutre", "mnemonic": "Haja = une chose (« haja okhra ? » au marché). Hwayej = les choses, les affaires.", "variants": ["hwayej jdad (des vêtements neufs)"] },
+    { "id": "dz10-kabbot", "chat": "kabbot / jakita", "latin": "kabboṭ / jakita", "ar": "كبوط / جاكيتة", "fr": "Le manteau / la veste", "pos": "nom", "register": "neutre", "mnemonic": "Kabbot, du français « capote » (le grand manteau). Jakita → « jaquette »." },
+    { "id": "dz10-sabbat", "chat": "sabbat", "latin": "ṣabbaṭ", "ar": "صباط", "fr": "Les chaussures", "pos": "nom", "register": "neutre", "mnemonic": "De l'espagnol « zapato » (chaussure)." },
+    { "id": "dz10-serwal", "chat": "serwal / qmija", "latin": "serwal / qmija", "ar": "سروال / قميجة", "fr": "Le pantalon / la chemise", "pos": "nom", "register": "neutre", "mnemonic": "Serwal → « sarouel », le pantalon large ! Qmija → « chemise »." },
+    { "id": "dz10-mdhalla", "chat": "mdhalla", "latin": "mdhalla", "ar": "مظلة", "fr": "Le parapluie", "pos": "nom", "register": "neutre", "mnemonic": "Même racine que « dhall », l'ombre : le parapluie fait de l'ombre… et protège de la pluie.", "variants": ["parapli"] },
+    { "id": "dz10-skhoun", "chat": "skhoun / bared", "latin": "skhoun / bared", "ar": "سخون / بارد", "fr": "Chaud / froid (une boisson, l'eau…)", "pos": "adjectif", "register": "neutre", "mnemonic": "Skhoun, comme « chorba skhouna ». Bared → « barrer » le chaud.", "variants": ["skhouna / barda (au féminin)"] },
+    { "id": "dz10-ghatti", "chat": "ghatti rouhek", "latin": "ghaṭṭi rouḥek", "ar": "غطي روحك", "fr": "Couvre-toi bien", "pos": "expression", "register": "affectueux", "mnemonic": "Ghatti = couvre. Rouhek = toi-même (mot à mot « ton âme »).", "note": "La phrase préférée des mamans et des grands-mères dès que la température descend 😄" },
+    { "id": "dz10-3reqt", "chat": "3reqt", "latin": "ʿreqt", "ar": "عرقت", "fr": "J'ai transpiré, je suis en sueur", "pos": "verbe", "register": "neutre", "mnemonic": "3req = la sueur. Avec -t pour « je » au passé : 3reqt." },
+    { "id": "dz10-ida", "chat": "ida", "latin": "ida", "ar": "إذا", "fr": "Si (condition)", "pos": "mot", "register": "neutre", "mnemonic": "Ida → « idée » : si j'ai une idée…", "variants": ["ila (à l'ouest)"] }
+  ],
+
+  "contextPhrases": [
+    {
+      "id": "dz10-c1",
+      "chat": "Ghatti rouhek, benti, rah lberd !",
+      "fr": "Couvre-toi bien, ma fille, il fait froid !",
+      "when": "Tu sors en hiver.",
+      "with": "Une mère ou une grand-mère",
+      "register": "affectueux",
+      "culturalNote": "Sortir sans veste en hiver, c'est s'exposer à un sermon… et à « darbek lberd » (tu vas prendre froid) !"
+    },
+    {
+      "id": "dz10-c2",
+      "chat": "Rahi skhana bezzaf, 3reqt !",
+      "fr": "Il fait très chaud, je suis en sueur !",
+      "when": "En plein été, en ville.",
+      "with": "Amis, famille",
+      "register": "familier",
+      "culturalNote": "L'été, les journées sont rythmées par la chaleur : on sort le matin et le soir, et l'après-midi on fait la sieste (lqayla)."
+    },
+    {
+      "id": "dz10-c3",
+      "chat": "Ida tsobb, ddi mdhalla.",
+      "fr": "S'il pleut, prends le parapluie.",
+      "when": "Quelqu'un sort et le ciel est gris.",
+      "with": "Un proche (à une femme : ddi, même forme)",
+      "register": "neutre",
+      "culturalNote": "La pluie est vue comme une bénédiction (rahma) : après des mois secs, on l'accueille avec un « l7amdoulah »."
+    },
+    {
+      "id": "dz10-c4",
+      "chat": "Lyoum ljaw mli7, nrouhou l lbhar ?",
+      "fr": "Il fait beau aujourd'hui, on va à la plage ?",
+      "when": "Un samedi ensoleillé.",
+      "with": "Amis, cousins",
+      "register": "familier",
+      "culturalNote": "Lbhar (la mer) est le grand loisir de l'été : on y va en famille, avec le parasol, la pastèque et le thé."
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "dz10-d1",
+      "type": "chatSim",
+      "title": "Yemma te voit sortir",
+      "contact": { "name": "Yemma", "avatar": "👩🏽‍🦱", "relation": "maman", "register": "affectueux" },
+      "turns": [
+        { "from": "them", "chat": "Win rayha hakda ?! Rah lberd, lbsi kabbot !", "fr": "Où vas-tu comme ça ?! Il fait froid, mets un manteau !" },
+        {
+          "from": "me",
+          "prompt": "Rassure-la : tu as une veste",
+          "options": [
+            { "chat": "Ma t9al9ich yemma, rani labsa jakita.", "fr": "Ne t'inquiète pas maman, je porte une veste.", "score": "natural", "feedback": "Parfait : labsa = je porte (au féminin)." },
+            { "chat": "Rahi skhana bezzaf !", "fr": "Il fait très chaud !", "score": "wrong", "feedback": "En plein hiver ? Elle ne va pas te croire 😄", "reaction": { "chat": "Skhana ?! F chta ?! 😅", "fr": "Chaud ?! En hiver ?! 😅" } },
+            { "chat": "Wah.", "fr": "Oui.", "score": "ok", "feedback": "Ça passe, mais elle voudrait être rassurée !" }
+          ]
+        },
+        { "from": "them", "chat": "W kifach ljaw ? Rahi tsobb ?", "fr": "Et quel temps fait-il ? Il pleut ?" },
+        {
+          "from": "me",
+          "prompt": "Réponds : « S'il pleut, je prends le parapluie »",
+          "build": {
+            "answer": ["ida", "tsobb", ",", "nddi", "mdhalla"],
+            "distractors": ["ki", "sabbat"],
+            "fr": "S'il pleut, je prends le parapluie"
+          }
+        },
+        { "from": "them", "chat": "Mliha benti. Ghatti rouhek mlih ❤️", "fr": "C'est bien ma fille. Couvre-toi bien ❤️" },
+        {
+          "from": "me",
+          "prompt": "Promets-le-lui",
+          "options": [
+            { "chat": "Nchallah yemma, ma t9al9ich !", "fr": "Promis maman, ne t'inquiète pas !", "score": "natural", "feedback": "Parfait." },
+            { "chat": "Nelbes sabbat f rasi.", "fr": "Je mets des chaussures sur ma tête.", "score": "wrong", "feedback": "Original… mais les chaussures vont aux pieds 😄" },
+            { "chat": "Bslama.", "fr": "Au revoir.", "score": "ok", "feedback": "Poli, mais rassure-la d'abord." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dz10-d2",
+      "type": "chatSim",
+      "title": "Amine veut aller à la plage",
+      "contact": { "name": "Amine", "avatar": "🧑🏻", "relation": "cousin", "register": "familier" },
+      "turns": [
+        { "from": "them", "chat": "Wesh ! Ghadwa nrouhou l lbhar ? 🏖️", "fr": "Salut ! Demain on va à la plage ? 🏖️" },
+        {
+          "from": "me",
+          "prompt": "Demande-lui quel temps il fera",
+          "options": [
+            { "chat": "Wah ! Bessah kifach ljaw ghadwa ?", "fr": "Oui ! Mais quel temps fera-t-il demain ?", "score": "natural", "feedback": "Parfait : kifach ljaw ?" },
+            { "chat": "Ghatti rouhek.", "fr": "Couvre-toi bien.", "score": "wrong", "feedback": "Pour la plage ? On dirait ta mère 😄" },
+            { "chat": "Kifach ?", "fr": "Comment ?", "score": "ok", "feedback": "Il ne comprendra pas : précise « kifach ljaw ? »." }
+          ]
+        },
+        { "from": "them", "chat": "Chems w skhana, ljaw mli7 bezzaf ☀️", "fr": "Soleil et chaleur, il fera très beau ☀️" },
+        {
+          "from": "me",
+          "prompt": "Accepte : « S'il fait beau, je viens ! »",
+          "build": {
+            "answer": ["ida", "ljaw", "mli7", ",", "nji", "!"],
+            "distractors": ["khayeb", "ki"],
+            "fr": "S'il fait beau, je viens !"
+          }
+        },
+        { "from": "them", "chat": "Top ! Jib della3 😎", "fr": "Top ! Apporte une pastèque 😎" },
+        {
+          "from": "me",
+          "prompt": "Accepte en blaguant sur la chaleur",
+          "options": [
+            { "chat": "Hhh wah, w nji b sabbat ta3 lbhar !", "fr": "Haha oui, et je viens avec mes chaussures de plage !", "score": "natural", "feedback": "Bien, avec « sabbat » 😄" },
+            { "chat": "Rah lberd, ma nrouhch.", "fr": "Il fait froid, je n'y vais pas.", "score": "wrong", "feedback": "Il vient de te dire qu'il fera très beau !" },
+            { "chat": "Ok.", "fr": "Ok.", "score": "ok", "feedback": "Ça passe, mais tu peux faire mieux en darija 😉" }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "exercises": [
+    { "id": "dz10-e1", "type": "matchPairs", "instruction": "Relie chaque mot à sa traduction", "pairs": ["dz10-chta", "dz10-rih", "dz10-ttelj", "dz10-kabbot", "dz10-sabbat", "dz10-serwal"] },
+    {
+      "id": "dz10-e2", "type": "mcq",
+      "instruction": "« Rahi tsobb » veut dire…",
+      "options": ["Il pleut", "Il fait chaud", "Il neige"], "answer": "Il pleut",
+      "explanation": "Sobb = verser : la pluie « se verse ». Il fait chaud : rahi skhana. La neige : ttelj."
+    },
+    {
+      "id": "dz10-e3", "type": "hiddenDigit",
+      "instruction": "Quel chiffre manque ? (3 = ع, 7 = ح)",
+      "items": [
+        { "masked": "rbi_", "answer": "3", "full": "rbi3" },
+        { "masked": "_reqt", "answer": "3", "full": "3reqt" },
+        { "masked": "ljaw mli_", "answer": "7", "full": "ljaw mli7" },
+        { "masked": "jib della_", "answer": "3", "full": "jib della3" }
+      ],
+      "options": ["3", "7", "9"]
+    },
+    {
+      "id": "dz10-e4", "type": "mcq",
+      "instruction": "En darija, le mot « chta » veut dire…",
+      "options": ["La pluie, et aussi l'hiver", "Le vent du désert", "La neige en montagne"], "answer": "La pluie, et aussi l'hiver",
+      "explanation": "Chta désigne la pluie et la saison des pluies, l'hiver."
+    },
+    {
+      "id": "dz10-e5", "type": "cloze",
+      "instruction": "Complète la conversation.",
+      "lines": [
+        { "who": "Yemma → Lina", "chat": "Rah lberd, {{1}} kabbot !" },
+        { "who": "Lina", "chat": "{{2}} tsobb, nddi mdhalla." }
+      ],
+      "blanks": {
+        "1": { "options": ["lbsi", "lbes", "nelbes"], "answer": "lbsi", "hint": "Un ordre à Lina, une femme : -i." },
+        "2": { "options": ["Ida", "Ki", "Bessah"], "answer": "Ida", "hint": "Une condition (peut-être) : si." }
+      },
+      "explanation": "Lbsi = mets (à une femme). Ida = si (ki = quand)."
+    },
+    {
+      "id": "dz10-e6", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Tu parles à ton cousin Amine.",
+      "tokens": ["Lbsi", "kabbot", ",", "rah", "lberd", "!"],
+      "intruderIndex": 0, "fix": "Lbes",
+      "explanation": "Amine est un homme : « lbes kabbot » (lbsi, c'est pour une femme)."
+    },
+    {
+      "id": "dz10-e7", "type": "registerHunt",
+      "instruction": "Un mot d'arabe littéraire s'est glissé. Touche-le.",
+      "tokens": ["Lyoum", "kayen", "lmatar", "bezzaf", "."],
+      "intruderIndex": 2, "fix": "chta",
+      "explanation": "« Lmatar » (la pluie) est de l'arabe littéraire. En darija : « chta »."
+    },
+    {
+      "id": "dz10-e8", "type": "registerSort",
+      "instruction": "Été ou hiver ?",
+      "bins": [
+        { "id": "ete", "label": "En été", "avatar": "☀️" },
+        { "id": "hiver", "label": "En hiver", "avatar": "🌧️" }
+      ],
+      "items": [
+        { "chat": "Rahi skhana, 3reqt !", "bin": "ete" },
+        { "chat": "Ddi mdhalla, rahi tsobb.", "bin": "hiver" },
+        { "chat": "Nrouhou l lbhar ?", "bin": "ete" },
+        { "chat": "Lbsi kabbot, rah lberd.", "bin": "hiver" }
+      ],
+      "explanation": "Chaleur, sueur, plage : l'été. Pluie, parapluie, manteau, froid : l'hiver."
+    },
+    {
+      "id": "dz10-e9", "type": "sentenceBuilder",
+      "instruction": "Traduis : « S'il pleut, prends le parapluie » (à un homme)",
+      "fr": "S'il pleut, prends le parapluie",
+      "answer": ["ida", "tsobb", ",", "ddi", "mdhalla"],
+      "distractors": ["ki", "lbes"],
+      "explanation": "Ida = si (ki = quand). Ddi = prends, emporte."
+    },
+    {
+      "id": "dz10-e10", "type": "typeAnswer",
+      "instruction": "Écris en darija : « Il fait froid »",
+      "fr": "Il fait froid",
+      "accept": ["rah lberd", "lberd", "kayen lberd"],
+      "explanation": "Rah lberd = mot à mot « le froid est là »."
+    }
+  ],
+
+  "srs": {
+    "introduce": ["dz10-kifach", "dz10-mli7", "dz10-lberd", "dz10-chta", "dz10-tsobb", "dz10-nelbes", "dz10-kabbot", "dz10-sabbat", "dz10-ghatti", "dz10-ida"],
+    "bonus": ["dz10-rih", "dz10-ttelj", "dz10-fsoul", "dz10-hwayej", "dz10-serwal", "dz10-mdhalla", "dz10-skhoun", "dz10-3reqt"]
+  }
+}

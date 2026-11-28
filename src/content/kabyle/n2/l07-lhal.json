@@ -1,0 +1,273 @@
+{
+  "id": "kab-n2-l07",
+  "language": "kabyle",
+  "level": 2,
+  "order": 7,
+  "title": "Amek yella lḥal ? La météo et les vêtements",
+  "goal": "Dire le temps qu'il fait, parler des saisons, dire si l'on a chaud ou froid, nommer les vêtements du quotidien et faire une phrase avec « si ».",
+  "estimatedMinutes": 12,
+  "regionNote": "Kabyle courant de Grande Kabylie. « Lḥal » veut dire à la fois le temps qu'il fait et l'état des choses. En montagne, l'hiver est rude : la neige (adfel) recouvre souvent le Djurdjura.",
+
+  "grammarNotes": [
+    {
+      "id": "kab10-g-lhal",
+      "title": "La météo avec lḥal",
+      "body": "Pour le temps qu'il fait, le sujet est souvent lḥal (le temps) : yelha lḥal (il fait beau), diri lḥal (il fait mauvais), yeḥma lḥal (il fait chaud), yesmeḍ lḥal (il fait froid). Pour la pluie, on dit yekkat ugeffur (« la pluie frappe ») : après le verbe, ageffur passe à l'état d'annexion, ugeffur.",
+      "examples": [
+        { "text": "Ass-a yesmeḍ lḥal aṭas.", "fr": "Aujourd'hui il fait très froid." },
+        { "text": "Yekkat ugeffur, ur teffeɣ ara !", "fr": "Il pleut, ne sors pas !" }
+      ]
+    },
+    {
+      "id": "kab10-g-ired",
+      "title": "S'habiller : ired, ddel iman-ik",
+      "body": "Ired = mets (un vêtement), habille-toi : même forme pour un homme et une femme (ired lkabbuṭ, mets le manteau). Pour « couvre-toi », on ajoute « toi-même » : ddel iman-ik (à un homme), ddel iman-im (à une femme).",
+      "examples": [
+        { "text": "Ired lkabbuṭ, yesmeḍ lḥal !", "fr": "Mets ton manteau, il fait froid !" },
+        { "text": "Ddel iman-im, a yelli.", "fr": "Couvre-toi, ma fille." }
+      ]
+    },
+    {
+      "id": "kab10-g-ma",
+      "title": "Ma = si",
+      "body": "Pour une condition, on commence par ma (si) : ma yekkat ugeffur, ad awiɣ lparapli (s'il pleut, je prendrai le parapluie). Ne pas confondre avec mi ara (quand) : mi ara tawḍeḍ = quand tu arriveras (c'est sûr) ; ma yekkat ugeffur = s'il pleut (peut-être).",
+      "examples": [
+        { "text": "Ma yelha lḥal, ad nṛuḥ ɣer lebḥer.", "fr": "S'il fait beau, on ira à la mer." },
+        { "text": "Ma yesmeḍ lḥal, ad neqqim deg uxxam.", "fr": "S'il fait froid, on restera à la maison." }
+      ]
+    }
+  ],
+
+  "vocabulary": [
+    { "id": "kab10-amek", "text": "amek yella lḥal ?", "ascii": "amek yella lhal ?", "fr": "Quel temps fait-il ?", "pos": "expression", "register": "neutre", "answer": { "text": "yelha lḥal / diri lḥal", "fr": "Il fait beau / il fait mauvais" }, "mnemonic": "Amek (comment) + yella (il est) + lḥal (le temps). Mot à mot « comment est le temps ? »." },
+    { "id": "kab10-yelha", "text": "yelha lḥal / diri lḥal", "ascii": "yelha lhal / diri lhal", "fr": "Il fait beau / il fait mauvais", "pos": "expression", "register": "neutre", "mnemonic": "Yelha, comme « yelha aṭas » (c'est très bon) à table. Diri → « déprime » : il fait mauvais." },
+    { "id": "kab10-yehma", "text": "yeḥma lḥal / yesmeḍ lḥal", "ascii": "yehma lhal / yesmed lhal", "fr": "Il fait chaud / il fait froid", "pos": "expression", "register": "neutre", "mnemonic": "Ḥmu = être chaud, comme « ḥammam ». Smeḍ = être froid, comme asemmiḍ (le froid)." },
+    { "id": "kab10-ageffur", "text": "ageffur / iṭij", "ascii": "ageffur / itij", "fr": "La pluie / le soleil", "pos": "nom", "register": "neutre", "mnemonic": "Ageffur → « à gouffre » : la pluie qui tombe à verse. Iṭij → « il tige » : les rayons du soleil.", "variants": ["ugeffur (après un verbe)"] },
+    { "id": "kab10-yekkat", "text": "yekkat ugeffur", "ascii": "yekkat ugeffur", "fr": "Il pleut (mot à mot « la pluie frappe »)", "pos": "expression", "register": "neutre", "mnemonic": "Kkat = frapper : la pluie frappe le toit." },
+    { "id": "kab10-adu", "text": "aḍu", "ascii": "adu", "fr": "Le vent", "pos": "nom", "register": "neutre", "mnemonic": "Aḍu → « adieu » emporté par le vent.", "variants": ["yella waḍu (il y a du vent)"] },
+    { "id": "kab10-adfel", "text": "adfel", "ascii": "adfel", "fr": "La neige", "pos": "nom", "register": "neutre", "mnemonic": "Adfel → « à défiler » : les flocons qui défilent.", "note": "La neige recouvre chaque hiver les sommets du Djurdjura, et parfois les villages de montagne." },
+    { "id": "kab10-tagrest", "text": "anebdu / tafsut / tagrest", "ascii": "anebdu / tafsut / tagrest", "fr": "L'été / le printemps / l'hiver", "pos": "nom", "register": "neutre", "mnemonic": "Tafsut → le printemps, et le « Printemps berbère » (Tafsut Imaziɣen) d'avril 1980. Tagrest → « tas de gel ».", "variants": ["amwan (l'automne)", "deg unebdu (en été)"] },
+    { "id": "kab10-ired", "text": "ired", "ascii": "ired", "fr": "Mets (un vêtement), habille-toi", "pos": "verbe", "register": "neutre", "mnemonic": "Ired → « iris » de toutes les couleurs : choisis ta tenue.", "variants": ["iredt (à plusieurs)"] },
+    { "id": "kab10-lqecc", "text": "lqecc", "ascii": "lqecc", "fr": "Les vêtements, les affaires", "pos": "nom", "register": "neutre", "mnemonic": "Lqecc → « caisse » : on range ses affaires dans la caisse." },
+    { "id": "kab10-abernus", "text": "abernus / lkabbuṭ", "ascii": "abernus / lkabbut", "fr": "Le burnous / le manteau", "pos": "nom", "register": "neutre", "mnemonic": "Abernus → « burnous », le mot français vient du berbère ! Lkabbuṭ → « capote ».", "note": "Le burnous, grand manteau de laine à capuche, se porte l'hiver et aux grandes occasions (mariages, fêtes)." },
+    { "id": "kab10-taqendurt", "text": "taqendurt / aserwal", "ascii": "taqendurt / aserwal", "fr": "La robe / le pantalon", "pos": "nom", "register": "neutre", "mnemonic": "Taqendurt → la robe kabyle colorée des fêtes. Aserwal → « sarouel ».", "note": "La robe kabyle (taqendurt taqbaylit), aux couleurs vives et aux galons brodés, se porte aux fêtes et pour Yennayer." },
+    { "id": "kab10-isebbaden", "text": "isebbaḍen", "ascii": "isebbaden", "fr": "Les chaussures", "pos": "nom", "register": "neutre", "mnemonic": "Le même mot qu'en darija (sabbat), de l'espagnol « zapato ».", "variants": ["asebbaḍ (une chaussure)"] },
+    { "id": "kab10-parapli", "text": "lparapli", "ascii": "lparapli", "fr": "Le parapluie", "pos": "nom", "register": "neutre", "mnemonic": "Du français « parapluie », avec l'article l- collé." },
+    { "id": "kab10-smideg", "text": "smiḍeɣ / ḥmiɣ", "ascii": "smidegh / hmigh", "fr": "J'ai froid / j'ai chaud", "pos": "verbe", "register": "neutre", "mnemonic": "Les mêmes verbes que pour le temps (yesmeḍ, yeḥma), avec la marque de « je »." },
+    { "id": "kab10-ddel", "text": "ddel iman-ik / iman-im", "ascii": "ddel iman-ik / iman-im", "fr": "Couvre-toi (à un homme / à une femme)", "pos": "expression", "register": "affectueux", "mnemonic": "Ddel = couvrir. Iman-ik / iman-im = toi-même.", "note": "La phrase préférée des mamans et des grands-mères dès que la température descend 😄" },
+    { "id": "kab10-ma", "text": "ma", "ascii": "ma", "fr": "Si (condition)", "pos": "mot", "register": "neutre", "mnemonic": "Ma → « mais si… » : la condition.", "variants": ["ma yella (s'il y en a, déjà vu au marché)"] },
+    { "id": "kab10-awi", "text": "awi", "ascii": "awi", "fr": "Prends, emporte", "pos": "verbe", "register": "neutre", "mnemonic": "Awi → « à vie » : emporte-le partout.", "variants": ["awi-d (apporte, ramène)", "ad awiɣ (je prendrai)"] }
+  ],
+
+  "contextPhrases": [
+    {
+      "id": "kab10-c1",
+      "text": "Ddel iman-im, a yelli, yesmeḍ lḥal !",
+      "fr": "Couvre-toi, ma fille, il fait froid !",
+      "when": "Tu sors en hiver.",
+      "with": "Une mère ou une grand-mère",
+      "register": "affectueux",
+      "culturalNote": "Sortir sans veste en hiver, c'est s'exposer à un sermon… et à « ad k/kem-yeṭṭef usemmiḍ » (tu vas prendre froid) !"
+    },
+    {
+      "id": "kab10-c2",
+      "text": "Yeḥma lḥal aṭas, ḥmiɣ !",
+      "fr": "Il fait très chaud, j'ai chaud !",
+      "when": "En plein été.",
+      "with": "Amis, famille",
+      "register": "familier",
+      "culturalNote": "L'été, au village, on sort tôt le matin et le soir, quand l'air de la montagne fraîchit."
+    },
+    {
+      "id": "kab10-c3",
+      "text": "Ma yekkat ugeffur, awi lparapli.",
+      "fr": "S'il pleut, prends le parapluie.",
+      "when": "Quelqu'un sort et le ciel est gris.",
+      "with": "Un proche",
+      "register": "neutre",
+      "culturalNote": "La pluie est attendue avec soulagement après l'été sec : elle nourrit les oliviers et les figuiers."
+    },
+    {
+      "id": "kab10-c4",
+      "text": "Ass-a yelha lḥal, ad nṛuḥ ɣer lebḥer ?",
+      "fr": "Il fait beau aujourd'hui, on va à la mer ?",
+      "when": "Un samedi ensoleillé.",
+      "with": "Amis, cousins",
+      "register": "familier",
+      "culturalNote": "Les plages de Tigzirt, d'Azeffoun ou de Béjaïa sont les grands rendez-vous de l'été."
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "kab10-d1",
+      "type": "chatSim",
+      "title": "Yemma te voit sortir",
+      "contact": { "name": "Yemma", "avatar": "👩🏽‍🦱", "relation": "maman", "register": "affectueux" },
+      "turns": [
+        { "from": "them", "text": "Anda ara tṛuḥeḍ akka ?! Yesmeḍ lḥal, ired lkabbuṭ !", "fr": "Où vas-tu comme ça ?! Il fait froid, mets ton manteau !" },
+        {
+          "from": "me",
+          "prompt": "Dis-lui que tu vas le mettre",
+          "options": [
+            { "text": "Ih a yemma, ad ireɣ lkabbuṭ.", "fr": "Oui maman, je vais mettre mon manteau.", "score": "natural", "feedback": "Parfait : ad ireɣ = je vais mettre." },
+            { "text": "Yeḥma lḥal aṭas !", "fr": "Il fait très chaud !", "score": "wrong", "feedback": "En plein hiver ? Elle ne va pas te croire 😄", "reaction": { "text": "Yeḥma ?! Deg tegrest ?! 😅", "fr": "Chaud ?! En hiver ?! 😅" } },
+            { "text": "Ih.", "fr": "Oui.", "score": "ok", "feedback": "Ça passe, mais elle voudrait être rassurée !" }
+          ]
+        },
+        { "from": "them", "text": "Ma d ageffur ? Yekkat ?", "fr": "Et la pluie ? Il pleut ?" },
+        {
+          "from": "me",
+          "prompt": "Réponds : « S'il pleut, je prendrai le parapluie »",
+          "build": {
+            "answer": ["ma", "yekkat", "ugeffur", ",", "ad", "awiɣ", "lparapli"],
+            "distractors": ["mi", "ageffur"],
+            "text": "Ma yekkat ugeffur, ad awiɣ lparapli.",
+            "fr": "S'il pleut, je prendrai le parapluie."
+          }
+        },
+        { "from": "them", "text": "Ihi. Ddel iman-im ❤️", "fr": "Bien. Couvre-toi ❤️" },
+        {
+          "from": "me",
+          "prompt": "Promets-le-lui",
+          "options": [
+            { "text": "Ih a yemma, ur ttaggad ara !", "fr": "Oui maman, n'aie pas peur !", "score": "natural", "feedback": "Parfait, avec la négation ur … ara." },
+            { "text": "Ad ireɣ isebbaḍen ɣef uqerruy.", "fr": "Je vais mettre les chaussures sur ma tête.", "score": "wrong", "feedback": "Original… mais les chaussures vont aux pieds 😄" },
+            { "text": "Ar tura.", "fr": "À tout de suite.", "score": "ok", "feedback": "Poli, mais rassure-la d'abord." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kab10-d2",
+      "type": "chatSim",
+      "title": "Tanina veut aller à la mer",
+      "contact": { "name": "Tanina", "avatar": "👩🏽", "relation": "amie", "register": "familier" },
+      "turns": [
+        { "from": "them", "text": "Azul ! Azekka ad nṛuḥ ɣer lebḥer ? 🏖️", "fr": "Salut ! Demain on va à la mer ? 🏖️" },
+        {
+          "from": "me",
+          "prompt": "Demande-lui quel temps il fera",
+          "options": [
+            { "text": "Ih ! Maca amek ara yili lḥal azekka ?", "fr": "Oui ! Mais quel temps fera-t-il demain ?", "score": "natural", "feedback": "Parfait : amek ara yili lḥal ? (au futur)." },
+            { "text": "Ddel iman-im.", "fr": "Couvre-toi.", "score": "wrong", "feedback": "Pour la plage ? On dirait ta mère 😄" },
+            { "text": "Amek ?", "fr": "Comment ?", "score": "ok", "feedback": "Elle ne comprendra pas : précise « amek ara yili lḥal ? »." }
+          ]
+        },
+        { "from": "them", "text": "Iṭij, ad yeḥmu lḥal aṭas ☀️", "fr": "Du soleil, il fera très chaud ☀️" },
+        {
+          "from": "me",
+          "prompt": "Accepte : « S'il fait beau, je viens ! »",
+          "build": {
+            "answer": ["ma", "yelha", "lḥal", ",", "ad", "d-aseɣ", "!"],
+            "distractors": ["diri", "mi"],
+            "text": "Ma yelha lḥal, ad d-aseɣ !",
+            "fr": "S'il fait beau, je viens !"
+          }
+        },
+        { "from": "them", "text": "Ayuz ! Awi-d ddellaɛ 😎", "fr": "Top ! Apporte une pastèque 😎" },
+        {
+          "from": "me",
+          "prompt": "Accepte",
+          "options": [
+            { "text": "Hhh ih, ad t-id-awiɣ !", "fr": "Haha oui, je l'apporte !", "score": "natural", "feedback": "Parfait : ad t-id-awiɣ = je vais l'apporter." },
+            { "text": "Yesmeḍ lḥal, ur ṛuḥeɣ ara.", "fr": "Il fait froid, je n'y vais pas.", "score": "wrong", "feedback": "Elle vient de te dire qu'il fera très chaud !" },
+            { "text": "Ih.", "fr": "Oui.", "score": "ok", "feedback": "Ça passe, mais tu peux faire mieux en kabyle 😉" }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "exercises": [
+    { "id": "kab10-e1", "type": "matchPairs", "instruction": "Relie chaque mot à sa traduction", "pairs": ["kab10-ageffur", "kab10-adfel", "kab10-adu", "kab10-abernus", "kab10-taqendurt", "kab10-isebbaden"] },
+    {
+      "id": "kab10-e2", "type": "mcq",
+      "instruction": "« Yekkat ugeffur » veut dire…",
+      "options": ["Il pleut", "Il fait chaud", "Il neige"], "answer": "Il pleut",
+      "explanation": "Mot à mot « la pluie frappe ». Il fait chaud : yeḥma lḥal. La neige : adfel."
+    },
+    {
+      "id": "kab10-e3", "type": "letterHunt",
+      "instruction": "Quelle lettre kabyle manque ?",
+      "items": [
+        { "masked": "a_u", "answer": "ḍ", "full": "aḍu" },
+        { "masked": "i_ij", "answer": "ṭ", "full": "iṭij" },
+        { "masked": "ye_ma lḥal", "answer": "ḥ", "full": "yeḥma lḥal" },
+        { "masked": "smiḍe_", "answer": "ɣ", "full": "smiḍeɣ" }
+      ],
+      "options": ["ḍ", "ṭ", "ḥ", "ɣ", "d"]
+    },
+    {
+      "id": "kab10-e4", "type": "mcq",
+      "instruction": "L'abernus (le burnous), c'est…",
+      "options": ["Un grand manteau de laine à capuche, porté l'hiver et aux fêtes", "Une robe d'été", "Un chapeau de paille"], "answer": "Un grand manteau de laine à capuche, porté l'hiver et aux fêtes",
+      "explanation": "Le burnous est un vêtement berbère traditionnel : le mot français vient d'ailleurs du berbère « abernus »."
+    },
+    {
+      "id": "kab10-e5", "type": "cloze",
+      "instruction": "Complète la conversation.",
+      "lines": [
+        { "who": "Yemma → Lina", "text": "Yesmeḍ lḥal, {{1}} lkabbuṭ !" },
+        { "who": "Lina", "text": "{{2}} yekkat ugeffur, ad awiɣ lparapli." }
+      ],
+      "blanks": {
+        "1": { "options": ["ired", "ireɣ", "tired"], "answer": "ired", "hint": "Un ordre : l'impératif, même forme pour une femme." },
+        "2": { "options": ["Ma", "Mi", "Ala"], "answer": "Ma", "hint": "Une condition (peut-être) : si." }
+      },
+      "explanation": "Ired = mets. Ma = si (mi ara = quand)."
+    },
+    {
+      "id": "kab10-e6", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Tu parles à ta tante Taous.",
+      "tokens": ["Ddel", "iman-ik", ",", "a", "ɛemti", "!"],
+      "intruderIndex": 1, "fix": "iman-im",
+      "explanation": "Ɛemti est une femme : « ddel iman-im » (iman-ik, c'est pour un homme)."
+    },
+    {
+      "id": "kab10-e7", "type": "genreHunt",
+      "instruction": "Il y a une erreur de forme. Touche le mot fautif.",
+      "context": "Tu dis « Il pleut ».",
+      "tokens": ["Yekkat", "ageffur", "."],
+      "intruderIndex": 1, "fix": "ugeffur",
+      "explanation": "Après le verbe, le nom passe à l'état d'annexion : « yekkat ugeffur »."
+    },
+    {
+      "id": "kab10-e8", "type": "registerSort",
+      "instruction": "Été ou hiver ?",
+      "bins": [
+        { "id": "ete", "label": "En été", "avatar": "☀️" },
+        { "id": "hiver", "label": "En hiver", "avatar": "🌧️" }
+      ],
+      "items": [
+        { "text": "Yeḥma lḥal, ad nṛuḥ ɣer lebḥer !", "bin": "ete" },
+        { "text": "Yekkat ugeffur, awi lparapli.", "bin": "hiver" },
+        { "text": "Iṭij yelha ass-a.", "bin": "ete" },
+        { "text": "Ired abernus, yesmeḍ lḥal.", "bin": "hiver" }
+      ],
+      "explanation": "Chaleur, soleil, mer : l'été. Pluie, parapluie, burnous, froid : l'hiver."
+    },
+    {
+      "id": "kab10-e9", "type": "sentenceBuilder",
+      "instruction": "Traduis : « S'il pleut, prends le parapluie »",
+      "fr": "S'il pleut, prends le parapluie",
+      "answer": ["ma", "yekkat", "ugeffur", ",", "awi", "lparapli"],
+      "distractors": ["ageffur", "mi"],
+      "explanation": "Ma = si. Après le verbe, ageffur devient ugeffur. Awi = prends, emporte."
+    },
+    {
+      "id": "kab10-e10", "type": "typeAnswer",
+      "instruction": "Écris en kabyle : « J'ai froid »",
+      "fr": "J'ai froid",
+      "accept": ["smiḍeɣ"],
+      "asciiTolerance": true,
+      "explanation": "Sans clavier kabyle, « smidegh » est accepté."
+    }
+  ],
+
+  "srs": {
+    "introduce": ["kab10-amek", "kab10-yelha", "kab10-yehma", "kab10-ageffur", "kab10-yekkat", "kab10-ired", "kab10-abernus", "kab10-smideg", "kab10-ddel", "kab10-ma"],
+    "bonus": ["kab10-adu", "kab10-adfel", "kab10-tagrest", "kab10-lqecc", "kab10-taqendurt", "kab10-isebbaden", "kab10-parapli", "kab10-awi"]
+  }
+}

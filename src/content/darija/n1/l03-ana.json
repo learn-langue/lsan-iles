@@ -55,7 +55,7 @@
     { "id": "dz3-mzewwej", "chat": "mzewwej / mzewwja", "latin": "mzewwej / mzewwja", "ar": "مزوج / مزوجة", "fr": "Marié / mariée", "pos": "adjectif", "register": "neutre", "mnemonic": "Même racine que « zoudj » (deux, couple) : marié = en couple.", "variants": ["mazal ma tzewwejt (pas encore marié·e)"] },
     { "id": "dz3-nt3allem", "chat": "rani nt3allem ed-darja", "latin": "rani ntʿallem ed-darja", "ar": "راني نتعلم الدارجة", "fr": "J'apprends la darija", "pos": "expression", "register": "neutre", "mnemonic": "« 3ilm » = le savoir. Nt3allem = j'apprends. Phrase magique qui fait sourire tout le monde." },
     { "id": "dz3-tcharrafna", "chat": "tcharrafna", "latin": "tcharrafna", "ar": "تشرّفنا", "fr": "Enchanté·e", "pos": "expression", "register": "poli", "mnemonic": "Mot à mot « on est honorés » : on se dit enchantés à deux." },
-    { "id": "dz3-bessah", "chat": "bessah", "latin": "bessaḥ", "ar": "بصح", "fr": "Mais", "pos": "mot", "register": "neutre", "mnemonic": "Mot à mot « en vérité » : « mais, en vrai… ».", "variants": ["bes", "walakin (plus formel)"] },
+    { "id": "dz3-bessah", "chat": "bessah", "latin": "beṣṣaḥ", "ar": "بصح", "fr": "Mais", "pos": "mot", "register": "neutre", "mnemonic": "Mot à mot « en vérité » : « mais, en vrai… ».", "variants": ["bes", "walakin (plus formel)"] },
     { "id": "dz3-ybarek", "chat": "llah ybarek", "latin": "llah ybarek", "ar": "الله يبارك", "fr": "Que Dieu bénisse (admiration bienveillante)", "pos": "expression", "register": "neutre", "mnemonic": "« Baraka » : la bénédiction. On la souhaite à ce qu'on admire.", "note": "On le dit quand on complimente un enfant, un mariage, une réussite : c'est une façon de protéger du mauvais œil.", "variants": ["tbarkallah"] }
   ],
 

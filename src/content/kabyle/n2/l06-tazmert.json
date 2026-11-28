@@ -1,0 +1,273 @@
+{
+  "id": "kab-n2-l06",
+  "language": "kabyle",
+  "level": 2,
+  "order": 6,
+  "title": "Ḥelkeɣ… La santé",
+  "goal": "Dire qu'on est malade et où l'on a mal, se faire comprendre à la pharmacie, comprendre une posologie et souhaiter un bon rétablissement.",
+  "estimatedMinutes": 12,
+  "regionNote": "Kabyle courant de Grande Kabylie. Pour la pharmacie et les médicaments, on garde souvent les mots venus du français ou de l'arabe (lfarmasi, ddwa, ṭṭbib).",
+
+  "grammarNotes": [
+    {
+      "id": "kab9-g-qerreh",
+      "title": "J'ai mal : iqerreḥ-iyi + partie du corps",
+      "body": "Pour dire où l'on a mal, on dit iqerreḥ-iyi (« il me fait mal ») puis la partie du corps. Placé après le verbe, le nom change de début (état d'annexion) : aqerruy → iqerreḥ-iyi uqerruy (j'ai mal à la tête), aɛebbuḍ → iqerreḥ-iyi uɛebbuḍ (j'ai mal au ventre).",
+      "examples": [
+        { "text": "Iqerreḥ-iyi uqerruy.", "fr": "J'ai mal à la tête." },
+        { "text": "Iqerreḥ-iyi uɛrur aṭas.", "fr": "J'ai très mal au dos." }
+      ]
+    },
+    {
+      "id": "kab9-g-kkem",
+      "title": "Acu k-yuɣen ? Ṛebbi ad kem-iḥlu",
+      "body": "Les petits mots k (toi, homme) et kem (toi, femme) se glissent devant le verbe : acu k-yuɣen ? / acu kem-yuɣen ? (qu'est-ce que tu as ?), Ṛebbi ad k-iḥlu / ad kem-iḥlu (que Dieu te guérisse). Tu les as déjà vus dans « ad kem-ɛiwneɣ ? ».",
+      "examples": [
+        { "text": "Acu kem-yuɣen, a yelli ?", "fr": "Qu'est-ce que tu as, ma fille ?" },
+        { "text": "Ṛebbi ad k-iḥlu, a gma !", "fr": "Bon rétablissement, mon frère !" }
+      ]
+    },
+    {
+      "id": "kab9-g-tikkal",
+      "title": "Combien de fois ? Les chiffres au féminin",
+      "body": "Tikkelt (une fois) est féminin : on compte donc avec les formes féminines du niveau 1 : yiwet n tikkelt (une fois), snat n tikkal (deux fois), kraḍet n tikkal (trois fois). On entend aussi tlata n tikkal. « Deg wass » = par jour.",
+      "examples": [
+        { "text": "Snat n tikkal deg wass.", "fr": "Deux fois par jour." },
+        { "text": "Yiwet n tikkelt kan.", "fr": "Une seule fois." }
+      ]
+    }
+  ],
+
+  "vocabulary": [
+    { "id": "kab9-helkeg", "text": "ḥelkeɣ", "ascii": "helkegh", "fr": "Je suis malade", "pos": "verbe", "register": "neutre", "mnemonic": "Ḥelkeɣ → « hélas, je… » suis malade.", "variants": ["aṭan (la maladie)", "yuḍen (il est malade)"] },
+    { "id": "kab9-acuk", "text": "acu k-yuɣen ? / acu kem-yuɣen ?", "ascii": "acu k-yughen ? / acu kem-yughen ?", "fr": "Qu'est-ce que tu as ? (à un homme / à une femme)", "pos": "expression", "register": "neutre", "answer": { "text": "iqerreḥ-iyi …", "fr": "J'ai mal à …" }, "mnemonic": "Mot à mot « qu'est-ce qui t'est arrivé ? ». K pour un homme, kem pour une femme." },
+    { "id": "kab9-qerreh", "text": "iqerreḥ-iyi …", "ascii": "iqerreh-iyi …", "fr": "J'ai mal à … (mot à mot « … me fait mal »)", "pos": "verbe", "register": "neutre", "mnemonic": "Qerreḥ → « ça crève » : ça fait mal ! Iyi = moi.", "variants": ["qerḥen-iyi … (ils me font mal)"] },
+    { "id": "kab9-aqerruy", "text": "aqerruy / aɛebbuḍ", "ascii": "aqerruy / a3ebbud", "fr": "La tête / le ventre", "pos": "nom", "register": "neutre", "mnemonic": "Aqerruy → « carré » comme une tête dure 😄 Aɛebbuḍ → « à Bouddha » : le ventre rond.", "variants": ["uqerruy, uɛebbuḍ (après un verbe)"] },
+    { "id": "kab9-tughmas", "text": "tuɣmas / allen", "ascii": "tughmas / allen", "fr": "Les dents / les yeux", "pos": "nom", "register": "neutre", "mnemonic": "Tuɣmas → « tu mâches » avec tes dents. Allen → « allons » voir, avec les yeux." },
+    { "id": "kab9-aerur", "text": "aɛrur / aḍar", "ascii": "a3rur / adar", "fr": "Le dos / le pied, la jambe", "pos": "nom", "register": "neutre", "mnemonic": "Aɛrur → « à rouler » sur le dos. Aḍar, vu dans « s uḍar » (à pied)." },
+    { "id": "kab9-tawla", "text": "tawla", "ascii": "tawla", "fr": "La fièvre", "pos": "nom", "register": "neutre", "mnemonic": "Tawla → « tôle » brûlante au soleil : la fièvre.", "variants": ["sɛiɣ tawla (j'ai de la fièvre)"] },
+    { "id": "kab9-asemmid", "text": "yeṭṭef-iyi usemmiḍ", "ascii": "yettef-iyi usemmid", "fr": "J'ai pris froid (mot à mot « le froid m'a attrapé·e »)", "pos": "expression", "register": "neutre", "mnemonic": "Ṭṭef = attraper (comme « ṭṭef ! », tiens !). Asemmiḍ = le froid, qui devient usemmiḍ après le verbe." },
+    { "id": "kab9-ttbib", "text": "ṭṭbib / ṭṭbiba", "ascii": "ttbib / ttbiba", "fr": "Le médecin / la médecin", "pos": "nom", "register": "neutre", "mnemonic": "Le même qu'en darija, et que le « toubib » français !" },
+    { "id": "kab9-farmasi", "text": "lfarmasi", "ascii": "lfarmasi", "fr": "La pharmacie", "pos": "nom", "register": "neutre", "mnemonic": "Du français « pharmacie »." },
+    { "id": "kab9-ddwa", "text": "ddwa", "ascii": "ddwa", "fr": "Le médicament", "pos": "nom", "register": "neutre", "mnemonic": "Le même qu'en darija.", "variants": ["ddwa-agi (ce médicament-ci)"] },
+    { "id": "kab9-tikkal", "text": "snat n tikkal deg wass", "ascii": "snat n tikkal deg wass", "fr": "Deux fois par jour", "pos": "expression", "register": "neutre", "mnemonic": "Tikkelt (une fois) est féminin : snat, pas sin. Deg wass = dans la journée.", "variants": ["yiwet n tikkelt (une fois)", "tlata n tikkal (trois fois)"] },
+    { "id": "kab9-ihlu", "text": "Ṛebbi ad k-iḥlu / ad kem-iḥlu", "ascii": "Rebbi ad k-ihlu / ad kem-ihlu", "fr": "Bon rétablissement (à un homme / à une femme)", "pos": "expression", "register": "neutre", "mnemonic": "Ḥlu = guérir. Mot à mot « que Dieu te guérisse ».", "note": "La formule indispensable devant un malade, même pour un simple rhume." },
+    { "id": "kab9-acemma", "text": "ulac acemma", "ascii": "ulac acemma", "fr": "Ce n'est rien, pas grave", "pos": "expression", "register": "neutre", "mnemonic": "Ulac (il n'y a pas) + acemma (rien) : comme « ulac aɣilif »." },
+    { "id": "kab9-hlig", "text": "ḥliɣ cwiṭ", "ascii": "hligh cwit", "fr": "Je vais un peu mieux (je suis un peu guéri·e)", "pos": "expression", "register": "neutre", "mnemonic": "Le même verbe que dans « Ṛebbi ad k-iḥlu » : ḥliɣ = je suis guéri·e." },
+    { "id": "kab9-steefu", "text": "steɛfu", "ascii": "ste3fu", "fr": "Repose-toi", "pos": "verbe", "register": "neutre", "mnemonic": "Asteɛfu = le repos, comme dans « ussan n usteɛfu » (les jours de repos).", "variants": ["steɛfut (à plusieurs)"] },
+    { "id": "kab9-ammin", "text": "amin", "ascii": "amin", "fr": "Amen (réponse à un souhait)", "pos": "mot", "register": "neutre", "mnemonic": "Comme « amen » : on répond « amin » à chaque bénédiction.", "note": "Quand quelqu'un te souhaite la guérison ou du bien, on répond « amin » avant de remercier." }
+  ],
+
+  "contextPhrases": [
+    {
+      "id": "kab9-c1",
+      "text": "Ssmeḥ-iyi, iqerreḥ-iyi uqerruy. Tesɛiḍ ddwa ?",
+      "fr": "Excusez-moi, j'ai mal à la tête. Vous avez un médicament ?",
+      "when": "Tu entres dans une pharmacie.",
+      "with": "Le pharmacien ou la pharmacienne",
+      "register": "poli",
+      "culturalNote": "On demande souvent conseil directement au pharmacien avant d'aller chez le médecin. Les pharmacies de garde ouvrent la nuit et le vendredi."
+    },
+    {
+      "id": "kab9-c2",
+      "text": "Ṛebbi ad k-iḥlu, a gma ! Steɛfu.",
+      "fr": "Bon rétablissement, mon frère ! Repose-toi.",
+      "when": "Un ami t'annonce qu'il est malade.",
+      "with": "Un ami (à une amie : ad kem-iḥlu)",
+      "register": "familier",
+      "culturalNote": "Rendre visite à un malade est une marque d'attention très forte. On arrive rarement les mains vides : fruits, jus, gâteaux."
+    },
+    {
+      "id": "kab9-c3",
+      "text": "Ulac acemma, yeṭṭef-iyi usemmiḍ, ḥliɣ cwiṭ.",
+      "fr": "Ce n'est rien, j'ai pris froid, je vais un peu mieux.",
+      "when": "On s'inquiète pour toi.",
+      "with": "Famille, collègues",
+      "register": "neutre",
+      "culturalNote": "Le froid est accusé de presque tout : marcher pieds nus, sortir les cheveux mouillés ou boire trop froid, c'est risquer « asemmiḍ » !"
+    },
+    {
+      "id": "kab9-c4",
+      "text": "Lḥemdullah ɣef sslama, a jida !",
+      "fr": "Dieu merci, tu vas bien, grand-mère !",
+      "when": "Ta grand-mère sort de l'hôpital.",
+      "with": "Un proche qui va mieux",
+      "register": "affectueux",
+      "culturalNote": "On le dit aussi à quelqu'un qui rentre de voyage. On te répondra par une bénédiction, à laquelle tu réponds « amin »."
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "kab9-d1",
+      "type": "chatSim",
+      "title": "À la pharmacie",
+      "contact": { "name": "Farida", "avatar": "👩🏽‍⚕️", "relation": "pharmacienne", "register": "poli" },
+      "turns": [
+        { "from": "them", "text": "Azul ! Acu kem-yuɣen, a yelli ?", "fr": "Bonjour ! Qu'est-ce que tu as, ma fille ?" },
+        {
+          "from": "me",
+          "prompt": "Dis que tu as mal à la tête et de la fièvre",
+          "options": [
+            { "text": "Iqerreḥ-iyi uqerruy, sɛiɣ tawla.", "fr": "J'ai mal à la tête, j'ai de la fièvre.", "score": "natural", "feedback": "Parfait : iqerreḥ-iyi uqerruy (avec l'état d'annexion) + sɛiɣ tawla." },
+            { "text": "Lluẓeɣ.", "fr": "J'ai faim.", "score": "wrong", "feedback": "Tu es à la pharmacie, pas à la boulangerie 😄", "reaction": { "text": "Hhh, dagi d lfarmasi, mačči d lḥanut ! 😄", "fr": "Haha, ici c'est la pharmacie, pas l'épicerie ! 😄" } },
+            { "text": "Ḥelkeɣ.", "fr": "Je suis malade.", "score": "ok", "feedback": "Juste, mais dis-lui où tu as mal pour qu'elle te conseille." }
+          ]
+        },
+        { "from": "them", "text": "Ṭṭef ddwa-agi. Snat n tikkal deg wass.", "fr": "Tiens ce médicament. Deux fois par jour." },
+        {
+          "from": "me",
+          "prompt": "Vérifie : « Deux fois par jour ? »",
+          "build": {
+            "answer": ["snat", "n", "tikkal", "deg", "wass", "?"],
+            "distractors": ["sin", "ass"],
+            "text": "Snat n tikkal deg wass ?",
+            "fr": "Deux fois par jour ?"
+          }
+        },
+        { "from": "them", "text": "Ih. Steɛfu, sew aman aṭas.", "fr": "Oui. Repose-toi, bois beaucoup d'eau." },
+        {
+          "from": "me",
+          "prompt": "Remercie-la et demande combien ça coûte",
+          "options": [
+            { "text": "Tanemmirt-im ! S acḥal ?", "fr": "Merci ! C'est combien ?", "score": "natural", "feedback": "Parfait, avec -im pour une femme." },
+            { "text": "Ad ččeɣ aman.", "fr": "Je vais manger de l'eau.", "score": "wrong", "feedback": "L'eau se boit (sew) 😄" },
+            { "text": "Ihi.", "fr": "D'accord.", "score": "ok", "feedback": "Ça passe, mais un merci fera plaisir." }
+          ]
+        },
+        { "from": "them", "text": "Ɛecrin alef. Ṛebbi ad kem-iḥlu !", "fr": "200 dinars. Bon rétablissement !" },
+        {
+          "from": "me",
+          "prompt": "Réponds à son souhait",
+          "options": [
+            { "text": "Amin, tanemmirt-im !", "fr": "Amen, merci !", "score": "natural", "feedback": "« Amin » est la réponse naturelle à un souhait." },
+            { "text": "Ṛebbi ad kem-iḥlu !", "fr": "Bon rétablissement ! (à elle)", "score": "wrong", "feedback": "C'est toi la malade : tu lui retournes son souhait 😄" },
+            { "text": "Ar timlilit.", "fr": "Au revoir.", "score": "ok", "feedback": "Poli, mais réponds d'abord à son souhait." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kab9-d2",
+      "type": "chatSim",
+      "title": "Yemma s'inquiète",
+      "contact": { "name": "Yemma", "avatar": "👩🏽‍🦱", "relation": "maman", "register": "affectueux" },
+      "turns": [
+        { "from": "them", "text": "A yelli, acu kem-yuɣen ? Ur teččiḍ ara ass-a…", "fr": "Ma fille, qu'est-ce que tu as ? Tu n'as pas mangé aujourd'hui…" },
+        {
+          "from": "me",
+          "prompt": "Dis que tu as pris froid et que tu as mal au ventre",
+          "options": [
+            { "text": "Yeṭṭef-iyi usemmiḍ, iqerreḥ-iyi uɛebbuḍ.", "fr": "J'ai pris froid, j'ai mal au ventre.", "score": "natural", "feedback": "Parfait : deux noms à l'état d'annexion après le verbe (usemmiḍ, uɛebbuḍ)." },
+            { "text": "Ḥliɣ, lluẓeɣ aṭas !", "fr": "Je suis guérie, j'ai très faim !", "score": "wrong", "feedback": "Elle s'inquiète parce que tu ne manges pas… et tu dis l'inverse 😄", "reaction": { "text": "Ihi, ečč ! 😅", "fr": "Alors mange ! 😅" } },
+            { "text": "Ḥelkeɣ cwiṭ.", "fr": "Je suis un peu malade.", "score": "ok", "feedback": "Juste, mais dis-lui ce que tu as." }
+          ]
+        },
+        { "from": "them", "text": "Ṛebbi ad kem-iḥlu ! Steɛfu, ad am-d-xedmeɣ latay.", "fr": "Bon rétablissement ! Repose-toi, je vais te faire du thé." },
+        {
+          "from": "me",
+          "prompt": "Réponds : « Merci maman, je vais un peu mieux »",
+          "build": {
+            "answer": ["tanemmirt", "a", "yemma", ",", "ḥliɣ", "cwiṭ"],
+            "distractors": ["ḥelkeɣ", "aṭas"],
+            "text": "Tanemmirt a yemma, ḥliɣ cwiṭ.",
+            "fr": "Merci maman, je vais un peu mieux."
+          }
+        },
+        { "from": "them", "text": "Lḥemdullah ❤️", "fr": "Dieu merci ❤️" }
+      ]
+    }
+  ],
+
+  "exercises": [
+    { "id": "kab9-e1", "type": "matchPairs", "instruction": "Relie chaque mot à sa traduction", "pairs": ["kab9-aqerruy", "kab9-tughmas", "kab9-aerur", "kab9-tawla", "kab9-ttbib", "kab9-ddwa"] },
+    {
+      "id": "kab9-e2", "type": "mcq",
+      "instruction": "« Ṛebbi ad kem-iḥlu » se dit…",
+      "options": ["À une femme malade", "À un homme malade", "À quelqu'un qui part en voyage"], "answer": "À une femme malade",
+      "explanation": "Kem = toi (une femme). À un homme : Ṛebbi ad k-iḥlu."
+    },
+    {
+      "id": "kab9-e3", "type": "letterHunt",
+      "instruction": "Quelle lettre kabyle manque ?",
+      "items": [
+        { "masked": "a_ebbuḍ", "answer": "ɛ", "full": "aɛebbuḍ" },
+        { "masked": "tu_mas", "answer": "ɣ", "full": "tuɣmas" },
+        { "masked": "iqerre_-iyi", "answer": "ḥ", "full": "iqerreḥ-iyi" },
+        { "masked": "_ṭbib", "answer": "ṭ", "full": "ṭṭbib" }
+      ],
+      "options": ["ɛ", "ɣ", "ḥ", "ṭ", "t"]
+    },
+    {
+      "id": "kab9-e4", "type": "mcq",
+      "instruction": "Un ami te dit : « Ḥelkeɣ, yeṭṭef-iyi usemmiḍ. » Que réponds-tu ?",
+      "options": ["Ṛebbi ad k-iḥlu !", "Ṣaḥḥa i yifassen-ik !", "Ar timlilit !"], "answer": "Ṛebbi ad k-iḥlu !",
+      "explanation": "Devant une personne malade, on souhaite toujours la guérison : ad k-iḥlu (à un homme)."
+    },
+    {
+      "id": "kab9-e5", "type": "cloze",
+      "instruction": "Complète la conversation.",
+      "lines": [
+        { "who": "Yemma → Lina", "text": "Acu {{1}} -yuɣen, a yelli ?" },
+        { "who": "Lina", "text": "Iqerreḥ-iyi {{2}} ." }
+      ],
+      "blanks": {
+        "1": { "options": ["kem", "k", "ten"], "answer": "kem", "hint": "Elle parle à sa fille : kem (toi, une femme)." },
+        "2": { "options": ["uqerruy", "aqerruy", "qerruy"], "answer": "uqerruy", "hint": "Après le verbe, aqerruy devient uqerruy." }
+      },
+      "explanation": "Acu kem-yuɣen ? = qu'est-ce que tu as (à une femme). Après iqerreḥ-iyi, le nom passe à l'état d'annexion."
+    },
+    {
+      "id": "kab9-e6", "type": "genreHunt",
+      "instruction": "Il y a une erreur de genre. Touche le mot fautif.",
+      "context": "Ton cousin Massi est malade.",
+      "tokens": ["Ṛebbi", "ad", "kem-iḥlu", ",", "a", "Massi", "!"],
+      "intruderIndex": 2, "fix": "k-iḥlu",
+      "explanation": "Massi est un homme : « Ṛebbi ad k-iḥlu » (kem, c'est pour une femme)."
+    },
+    {
+      "id": "kab9-e7", "type": "genreHunt",
+      "instruction": "Il y a une erreur de forme. Touche le mot fautif.",
+      "context": "Tu dis « J'ai mal au dos ».",
+      "tokens": ["Iqerreḥ-iyi", "aɛrur", "."],
+      "intruderIndex": 1, "fix": "uɛrur",
+      "explanation": "Après le verbe, le nom passe à l'état d'annexion : aɛrur → « iqerreḥ-iyi uɛrur »."
+    },
+    {
+      "id": "kab9-e8", "type": "registerSort",
+      "instruction": "Qui dit ça ?",
+      "bins": [
+        { "id": "pharma", "label": "Farida, la pharmacienne", "avatar": "👩🏽‍⚕️" },
+        { "id": "lina", "label": "Lina, la malade", "avatar": "🙋🏻‍♀️" }
+      ],
+      "items": [
+        { "text": "Acu kem-yuɣen ?", "bin": "pharma" },
+        { "text": "Iqerreḥ-iyi uqerruy.", "bin": "lina" },
+        { "text": "Snat n tikkal deg wass.", "bin": "pharma" },
+        { "text": "S acḥal ddwa-agi ?", "bin": "lina" }
+      ],
+      "explanation": "La pharmacienne demande ce qui ne va pas et explique la posologie. La malade décrit ses symptômes et paie."
+    },
+    {
+      "id": "kab9-e9", "type": "sentenceBuilder",
+      "instruction": "Traduis : « J'ai pris froid, j'ai mal au ventre »",
+      "fr": "J'ai pris froid, j'ai mal au ventre",
+      "answer": ["yeṭṭef-iyi", "usemmiḍ", ",", "iqerreḥ-iyi", "uɛebbuḍ"],
+      "distractors": ["asemmiḍ", "aɛebbuḍ"],
+      "explanation": "Après un verbe, les noms passent à l'état d'annexion : asemmiḍ → usemmiḍ, aɛebbuḍ → uɛebbuḍ."
+    },
+    {
+      "id": "kab9-e10", "type": "typeAnswer",
+      "instruction": "Écris en kabyle : « Je suis malade »",
+      "fr": "Je suis malade",
+      "accept": ["ḥelkeɣ"],
+      "asciiTolerance": true,
+      "explanation": "Sans clavier kabyle, « helkegh » est accepté."
+    }
+  ],
+
+  "srs": {
+    "introduce": ["kab9-helkeg", "kab9-acuk", "kab9-qerreh", "kab9-aqerruy", "kab9-tawla", "kab9-ttbib", "kab9-farmasi", "kab9-ddwa", "kab9-ihlu", "kab9-hlig"],
+    "bonus": ["kab9-tughmas", "kab9-aerur", "kab9-asemmid", "kab9-tikkal", "kab9-acemma", "kab9-steefu", "kab9-ammin"]
+  }
+}

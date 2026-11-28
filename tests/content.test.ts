@@ -38,6 +38,11 @@ describe('corpus', () => {
         }
       });
 
+      it('aucune lettre grecque ou cyrillique déguisée en lettre latine', () => {
+        // « і » cyrillique, « ο » grec… s'affichent comme des lettres latines mais cassent la correction des réponses.
+        expect(JSON.stringify(lesson).match(/[Ͱ-ϿЀ-ӿ]/g) ?? [], lesson.id).toEqual([]);
+      });
+
       it('les listes SRS pointent vers des mots existants', () => {
         for (const id of [...lesson.srs.introduce, ...lesson.srs.bonus]) expect(vocab.has(id), id).toBe(true);
       });
